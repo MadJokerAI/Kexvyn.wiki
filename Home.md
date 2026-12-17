@@ -1,6 +1,6 @@
 # Welcome to Kexvyn
 
-Kexvyn (said "KECKS-vin") is a free app for Windows, Mac and Linux that helps you **finish your videos and pictures before you share them**.
+Kexvyn (said "KECKS-vin") is a free, open-source app for Windows, Mac and Linux that helps you **finish your videos and pictures before you share them**.
 
 It's made for people who create pictures and clips with AI, especially **ComfyUI** users. Kexvyn reads the prompts that ComfyUI saves inside its files, so you can always see how something was made. It works with any video or picture, too.
 
@@ -11,7 +11,7 @@ It's made for people who create pictures and clips with AI, especially **ComfyUI
 | Page | What it's for |
 |---|---|
 | [Video](Video) | Add a logo or text, change the sound and colours, clean the metadata, make motion smoother, and save many videos in one go |
-| [Merge Clips](Merge-Clips) | Join clips into one video, with a transition at every cut |
+| [Merge / Edit](Merge-Clips) | Split, trim and arrange clips on a timeline, and join them into one video with a transition at every cut |
 | [Images](Images) | The same tools for pictures, plus format, size, sharpening and canvas |
 | [Metadata](Metadata) | Read the ComfyUI prompt and settings of any file, and see all its hidden tags |
 | [Gallery](Gallery) | Keep your best pictures and clips in categories, together with the prompts that made them |

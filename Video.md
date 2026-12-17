@@ -2,6 +2,8 @@
 
 The Video page is where you finish your clips: add a logo or text, change the sound and colours, clean the metadata, and save. Everything you set up is used for **every ticked video** in the list, so you can finish many videos in one go.
 
+The switch above the list chooses how they're saved: **Single / Batch** saves every video as a finished file of its own (this page), and **[Merge / Edit](Merge-Clips)** edits them on a timeline and joins them into one video.
+
 **On this page:** [Add videos](#add-videos) · [Logo](#logo) · [Text](#text) · [Audio](#audio) · [Color](#color) · [Metadata](#metadata) · [Quality & Motion](#quality--motion) · [Save](#save) · [Preview and Start](#preview-and-start)
 
 ## Add videos
@@ -12,6 +14,7 @@ The Video page is where you finish your clips: add a logo or text, change the so
 2. Tick the videos you want to save. Untick one to skip it.
 3. Click a video to see it in the preview.
 4. **Metadata** shows every hidden tag of the selected video. **Clear** empties the list.
+5. **Single / Batch** or **Merge / Edit**: save each video on its own, or [merge them into one](Merge-Clips).
 
 ## Logo
 
@@ -106,8 +109,8 @@ Saving takes longer with smooth motion, and the files get larger.
 
 ## Preview and Start
 
-![The preview, Preview and Start](images/video-preview.png)
+![The preview, play and Start](images/video-preview.png)
 
 1. The **preview** shows the logo, text and colours on the selected video while you set them up. Drag the logo or text in it to move them.
-2. **Preview** plays the video with your changes.
+2. **▶** plays the video with your changes.
 3. **Start** saves every ticked video. The bar shows how far it has come, and **Cancel** stops it.

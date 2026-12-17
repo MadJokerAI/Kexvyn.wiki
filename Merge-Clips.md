@@ -1,14 +1,48 @@
-# Merge Clips
+# Merge / Edit
 
-Merge Clips joins several clips into one video, with a transition at every cut. It's perfect for turning a set of AI clips into one longer video.
+**Merge / Edit** puts your clips on a timeline, where you can cut and arrange them, and joins them into one video with a transition at every cut. It's perfect for turning a set of AI clips into one longer video.
+
+It's part of the [Video page](Video): click **Merge / Edit** above the list. **Single / Batch**, next to it, saves every video as its own file instead. Both use the same list and the same settings.
 
 ## Put clips on the timeline
 
-![The timeline on the Merge Clips page](images/merge-timeline.png)
+![Merge / Edit with the clips on the timeline](images/merge-timeline.png)
 
-1. Open **Merge Clips** and click **+ Add clips**, or drag clips onto the window.
-2. The clips appear as blocks on the **timeline** (1). **Drag a block** to change the order.
-3. Between two clips you see how they meet, for example **Fade** and **1.0 s**. Click it to choose another transition, and how long it lasts.
+1. On the Video page, click **Merge / Edit** (1).
+2. Click **+ Add clips**, or drag clips onto the window. They're numbered in the list in the order they're joined.
+3. The clips appear as blocks on the **timeline** (2). **Drag a block**, or a row in the list, to change the order. Untick a clip to leave it out.
+4. Between two clips you see how they meet, for example **Fade** and **1.0 s**. Click it to choose another transition, and how long it lasts.
+5. Set the **Name of the merged video** on the **Save** tab (3).
+
+> **Tip:** need more room? Drag the small bar above the timeline up to make it taller.
+
+## Play, split, trim and undo
+
+![The buttons above the timeline](images/merge-controls.png)
+
+- **▶** (1) plays the selected clip. The **handle** (the line over the clips) shows where you are: drag it along all the clips, or move it with the **arrow keys** (**Shift**: one second at a time). Click it to play from there.
+- **Play all** (2) plays the whole merged video, with its transitions.
+- **Split** (3) turns the handle into **scissors**. Put them where you want to cut and click: the clip becomes two pieces, each with its own row in the list. Click **Split** again to get the play handle back.
+- **Trim** a clip by dragging the left or right side of its block. The row in the list shows the part that's used, for example `from 1.0 s`.
+- **Undo** (4), or **Ctrl+Z**, takes back the last split, trim, paste or delete.
+- **Crossfade sound** (5): the sound fades along with each transition. When it's off, the sound cuts straight over in the middle of each one.
+
+## Copy, paste and delete
+
+Select a clip or piece on the timeline, then:
+
+- **Ctrl+C** copies it, and **Ctrl+V** puts a copy right after the selected clip.
+- **Delete** removes it. **Undo** brings it back.
+
+Right-click a clip for the same: **Copy**, **Paste after** and **Delete**, plus **Show in folder** and **Leave out of the merge**.
+
+## Clips of another size
+
+The merged video gets the size of the **first** clip. If a clip has another size, Kexvyn tells you under the list and puts an **orange mark** on its row. Click the mark to choose how that clip fits:
+
+- **Fit, blurred background** (the default): the whole clip, with a blurred copy of itself around it
+- **Fit, black bars**: the whole clip, with black bars around it
+- **Fill, cut off the edges**: fills the picture, cutting off what doesn't fit
 
 ## Transitions
 
@@ -22,21 +56,11 @@ Merge Clips joins several clips into one video, with a transition at every cut. 
 | **Seamless cut** | Hides a jump where a piece of the same shot was cut out |
 | **And more** | Dissolve, Circle, Radial, Zoom in, Pixelize, Blur, Squeeze, Diagonal, and others |
 
-> **Seamless cut** makes a few new frames on each side of the cut with RIFE, so the jump disappears. It works best when both clips are from the same shot, for example when you cut a pause out of a clip.
-
-## The Merge tab
-
-![The Merge tab](images/merge-tab.png)
-
-- **Try transition** makes a few seconds around the selected cut and plays them.
-- **Preview all** plays the whole merged video.
-- **Crossfade the sound with the picture**: the sound fades along with each transition. When it's off, the sound cuts straight over in the middle of each one.
-- **Size**: the size of the finished video. A clip of another shape is fitted in whole, with a **Blurred** copy of itself or **Black** bars around it.
+> **Seamless cut** makes a few new frames on each side of the cut with RIFE, so the jump disappears. It works best when both clips are from the same shot, for example when you split a clip and cut a pause out of it.
 
 ## Save the merged video
 
-1. Set the name on the **Save** tab (**Name of the merged video**).
-2. Click **Merge** at the bottom.
-3. Kexvyn asks where to save: **Next to the original clips**, or **Choose a folder…** Then click **Merge** again.
+1. Click **Merge** (where **Start** usually is).
+2. Kexvyn asks where to save: **Next to the original clips**, or **Choose a folder…** Then click **Merge** again.
 
-The Logo, Text, Audio, Color, Metadata and Quality & Motion tabs work here too, just like on the [Video page](Video), and so does adding music or a voice on the Audio tab.
+The Logo, Text, Audio, Color, Metadata and Quality & Motion tabs work here too, just like with [Single / Batch](Video), and so does adding music or a voice on the Audio tab.

@@ -21,8 +21,8 @@ Download Kexvyn from the [Releases page](https://github.com/MadJokerAI/Kexvyn/re
 
 ![The main parts of the Kexvyn window](images/start-tour.png)
 
-1. **Page buttons**: switch between Video, Merge Clips, Images, Metadata, Gallery and Feed. **Settings** and **About** are at the right end.
-2. **Your files**: the videos or pictures you're working on. Tick the ones to save.
+1. **Page buttons**: switch between Video, Images, Metadata, Gallery and Feed. **Settings** and **About** are at the right end.
+2. **Your files**: the videos or pictures you're working on. Tick the ones to save. On the Video page, **Single / Batch** saves each video as its own file, and **Merge / Edit** joins them into one.
 3. **Tabs**: the tools for the page, such as Logo, Text, Audio and Color.
 4. **Preview**: shows what the finished file will look like while you change things.
 5. **Start**: saves every ticked file with your settings.
@@ -34,7 +34,7 @@ Download Kexvyn from the [Releases page](https://github.com/MadJokerAI/Kexvyn/re
 1. Open the **Video** page.
 2. Click **+ Add video** (1), or drag videos from your folder onto the window.
 3. Choose what to change on the tabs, for example add your logo on the **Logo** tab.
-4. Watch the result in the preview, or click **Preview** to play it.
+4. Watch the result in the preview, or click **▶** to play it.
 5. Click **Start** (2). The finished video is saved next to the original, with `_logo` at the end of its name. You can change this on the [Save tab](Video#save).
 
 > **Tip:** you can drop a picture onto the window too. Kexvyn asks whether it's a logo or a picture for the Images page.

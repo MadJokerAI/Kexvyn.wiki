@@ -4,7 +4,7 @@
 
 **Pages**
 - [Video](Video)
-- [Merge Clips](Merge-Clips)
+- [Merge / Edit](Merge-Clips)
 - [Images](Images)
 - [Metadata](Metadata)
 - [Gallery](Gallery)

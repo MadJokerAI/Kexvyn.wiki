@@ -37,7 +37,32 @@ Click a file to see it on the right, with its **Positive** and **Negative** prom
 - **Rename file**: rename the gallery's copy (the file it was added from keeps its name)
 - **Source folder**: open the folder the file is in
 - **Metadata**: every hidden tag of the file
-- **Remove**: moves the file to a Recycle Bin folder inside the gallery folder. Changed your mind? Click **Undo**.
+- **Remove**: moves the file to a Trash folder inside the gallery folder. Changed your mind? Click **Undo**.
+
+> **Tip:** drag a file out of the Gallery onto another app. Drop a ComfyUI picture onto ComfyUI to open the workflow that made it.
+
+## Edit, versions and export
+
+![Edit in Images, Export and the Edited filter](images/gallery-edit.png)
+
+**Edit in Video** or **Edit in Images** (1) sends the file to that page, so you can add a logo, text, colours and so on. When you save, Kexvyn asks where the edited file should go:
+
+- **In the gallery item**: it's kept with the original, in a versions folder inside the item. You see it under **Versions**, below the buttons. Click a version to use the buttons on it (Open, Export, Edit and so on).
+- **Choose a folder…**: it's saved somewhere else, and the gallery stays as it was.
+
+Tick **Edited** (3) to see only the files that have edited versions.
+
+**Export** (2) saves a copy of the file somewhere else, for example to share it:
+
+![The Export window](images/gallery-export.png)
+
+1. **Name**: what to call the copy. Leave it as it is to keep the file's own name.
+2. Choose what to export:
+   - **Only the file**: just the picture or clip
+   - **All files, in a folder**: the file and its thumbnails, in a new folder
+   - **As a zip**: the same, packed in one zip file to share
+3. **Include versions** also takes the edited versions along (with All files and As a zip).
+4. Click **Export…** and choose where to save it.
 
 ## Models and LoRAs
 
