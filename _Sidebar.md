@@ -12,4 +12,6 @@
 
 **[Settings and tips](Settings-and-tips)**
 
+**[Privacy](Privacy)**
+
 [Download Kexvyn](https://github.com/MadJokerAI/Kexvyn/releases/latest)

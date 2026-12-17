@@ -37,7 +37,7 @@ Click a file to see it on the right, with its **Positive** and **Negative** prom
 - **Rename file**: rename the gallery's copy (the file it was added from keeps its name)
 - **Source folder**: open the folder the file is in
 - **Metadata**: every hidden tag of the file
-- **Remove**: moves the file to a Trash folder inside the gallery folder. Changed your mind? Click **Undo**.
+- **Remove**: moves the file to your Recycle Bin (on a network or removable drive, to a Trash folder inside the gallery folder). Changed your mind? Click **Undo**.
 
 > **Tip:** drag a file out of the Gallery onto another app. Drop a ComfyUI picture onto ComfyUI to open the workflow that made it.
 

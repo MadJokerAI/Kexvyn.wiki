@@ -22,5 +22,6 @@ It's made for people who create pictures and clips with AI, especially **ComfyUI
 1. [Getting started](Getting-started): install Kexvyn and take a quick tour
 2. Pick the page for what you want to do from the table above
 3. [Settings and tips](Settings-and-tips): dark or light mode, updates, and help when something goes wrong
+4. [Privacy](Privacy): everything stays on your computer; the only network use is the update check
 
 > **Early version:** Kexvyn works, but it's still young and you may run into bugs. If something goes wrong, please tell me in [Issues](https://github.com/MadJokerAI/Kexvyn/issues). It helps a lot.
