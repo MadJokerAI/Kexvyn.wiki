@@ -1,0 +1,113 @@
+# Video
+
+The Video page is where you finish your clips: add a logo or text, change the sound and colours, clean the metadata, and save. Everything you set up is used for **every ticked video** in the list, so you can finish many videos in one go.
+
+**On this page:** [Add videos](#add-videos) · [Logo](#logo) · [Text](#text) · [Audio](#audio) · [Color](#color) · [Metadata](#metadata) · [Quality & Motion](#quality--motion) · [Save](#save) · [Preview and Start](#preview-and-start)
+
+## Add videos
+
+![The file list on the Video page](images/video-files.png)
+
+1. Click **+ Add video**, or drag videos onto the window.
+2. Tick the videos you want to save. Untick one to skip it.
+3. Click a video to see it in the preview.
+4. **Metadata** shows every hidden tag of the selected video. **Clear** empties the list.
+
+## Logo
+
+![The Logo tab](images/video-logo.png)
+
+1. Tick **Add logo to videos**.
+2. Pick a **slot** (1–5) and click **Load** to choose your logo picture. Each slot keeps its own logo, so you can switch between, for example, a light and a dark logo. **Delete** empties the slot, and **Undo** brings it back.
+3. Set how it looks:
+   - **Size**: how big the logo is
+   - **Distance from edge**: the space between the logo and the edge of the video
+   - **Opacity**: how see-through it is
+   - **Rotation**: turns the logo; **Reset** puts it straight again
+4. Choose the **Position** with the 3×3 grid, or drag the logo in the preview.
+5. Choose a **Movement**:
+   - **Still**: stays where you place it
+   - **Slide**: moves from **Start** to **End** across the video
+   - **Slide 2**: slides from Start to End and fades out, then another fades in at **Appear** and slides to **Finish**
+   - **Drift**: slowly circles the place you chose
+   - **Bounce**: bounces inside a dashed box; drag the box or its corners in the preview
+
+> **Tip:** with Slide and Slide 2, click **Start**, **End**, **Appear** or **Finish** first, then pick a place on the grid for it.
+
+## Text
+
+![The Text tab](images/video-text.png)
+
+1. Tick **Add a text box** and type your text.
+2. Choose the **font**, then set:
+   - **Text size** and **Box size**
+   - **Space inside the box**: room between the text and the edge of its box
+   - **Distance from edge**: room between the box and the edge of the video
+3. Click the colour squares to choose the colour of the **Text** and the **Box**. The slider next to each sets how see-through it is. Set the box to 0% to show only the text.
+4. **Position**, **Movement** and **Rotation** work just like on the [Logo tab](#logo).
+
+## Audio
+
+![The Audio tab](images/video-audio.png)
+
+**The clip's own sound**
+- Drag **Volume**, or click **Mute**, **50%**, **100%**, **150%** or **200%**. Above 100%, a limiter keeps loud parts clean. You can change it while the preview plays.
+- Tick **Remove the clip's own sound completely** to save the video without its sound track.
+
+**Add music or a voice**
+1. Click **Add audio…** and choose a sound file.
+2. **Volume of the added audio**: how loud it is next to the clip's own sound.
+3. **Starts at**: when in the video it begins.
+4. **Plays for**: how long it plays.
+5. **Remove** takes the added audio away again.
+
+## Color
+
+![The Color tab](images/video-color.png)
+
+1. Tick **Adjust colors**.
+2. Drag **Brightness**, **Contrast**, **Saturation** and **Warmth** until it looks right in the preview.
+3. **Reset** puts them all back.
+
+The logo and the text keep their own colours; only the video changes.
+
+## Metadata
+
+Metadata is hidden information inside a file: title, author, dates, camera details, the place it was made, and the **AI prompts** ComfyUI saves. Choose what happens to it:
+
+![The Metadata tab](images/video-metadata.png)
+
+- **Keep**: everything stays as it is. The box shows what the selected video has.
+- **Remove all**: everything is removed, including location, dates, software details and AI prompts. Good before sharing online, if you don't want to show your prompt.
+- **Replace**: everything is removed first, then your own **Title**, **Author**, **Comment**, **Copyright**, **Description** and **Creation date** are added. Empty fields are left out. Tick **Keep each video's own date** to keep the original dates. Under **Extra tags** you can add your own, one per line, as `name=value`.
+
+## Quality & Motion
+
+![The Quality & Motion tab](images/video-quality.png)
+
+**Quality**
+- **High**: looks the same as the original, with the largest files. Good for keeping or editing further.
+- **Balanced**: looks almost the same, with files about a quarter smaller.
+- **Small file**: about half the size, with slightly softer fine detail. Good for uploads with a size limit.
+
+**Smooth motion** makes movement look smoother by adding frames in between.
+- **2×** and **4×** double or quadruple the frames; **60 fps** gives 60 frames a second.
+- **Engine: Auto** uses RIFE on your graphics card, and FFmpeg where RIFE can't run.
+- **Try 3 seconds** makes a short sample, so you can see the result before saving everything.
+
+Saving takes longer with smooth motion, and the files get larger.
+
+## Save
+
+![The Save tab](images/video-save.png)
+
+- **Save finished videos to**: leave it empty to save each video next to its original, or click **Browse…** to choose a folder.
+- **File name ending**: added to each name. With `_logo`, `filename.mp4` is saved as `filename_logo.mp4`, so your original is never overwritten.
+
+## Preview and Start
+
+![The preview, Preview and Start](images/video-preview.png)
+
+1. The **preview** shows the logo, text and colours on the selected video while you set them up. Drag the logo or text in it to move them.
+2. **Preview** plays the video with your changes.
+3. **Start** saves every ticked video. The bar shows how far it has come, and **Cancel** stops it.

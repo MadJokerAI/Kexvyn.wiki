@@ -1,1 +1,26 @@
-The Kexvyn guide is on its way.
+# Welcome to Kexvyn
+
+Kexvyn (said "KECKS-vin") is a free app for Windows, Mac and Linux that helps you **finish your videos and pictures before you share them**.
+
+It's made for people who create pictures and clips with AI, especially **ComfyUI** users. Kexvyn reads the prompts that ComfyUI saves inside its files, so you can always see how something was made. It works with any video or picture, too.
+
+![The Kexvyn window: the page buttons along the top](images/home-window.png)
+
+## What you can do
+
+| Page | What it's for |
+|---|---|
+| [Video](Video) | Add a logo or text, change the sound and colours, clean the metadata, make motion smoother, and save many videos in one go |
+| [Merge Clips](Merge-Clips) | Join clips into one video, with a transition at every cut |
+| [Images](Images) | The same tools for pictures, plus format, size, sharpening and canvas |
+| [Metadata](Metadata) | Read the ComfyUI prompt and settings of any file, and see all its hidden tags |
+| [Gallery](Gallery) | Keep your best pictures and clips in categories, together with the prompts that made them |
+| [Feed](Feed) | Watch your ComfyUI output folders, and see new pictures and clips as soon as they're made |
+
+## Start here
+
+1. [Getting started](Getting-started): install Kexvyn and take a quick tour
+2. Pick the page for what you want to do from the table above
+3. [Settings and tips](Settings-and-tips): dark or light mode, updates, and help when something goes wrong
+
+> **Early version:** Kexvyn works, but it's still young and you may run into bugs. If something goes wrong, please tell me in [Issues](https://github.com/MadJokerAI/Kexvyn/issues). It helps a lot.
