@@ -15,7 +15,7 @@ It's made for people who create pictures and clips with AI, especially **ComfyUI
 | [Images](Images) | The same tools for pictures, plus format, size, sharpening and canvas |
 | [Metadata](Metadata) | Read the ComfyUI prompt and settings of any file, and see all its hidden tags |
 | [Gallery](Gallery) | Keep your best pictures and clips in categories, together with the prompts that made them |
-| [Feed](Feed) | Watch your ComfyUI output folders, and see new pictures and clips as soon as they're made |
+| [Feed](Feed) | Watch your ComfyUI output folders, see new pictures and clips as soon as they're made, look at them large, and touch up pictures |
 | [Notes & Ideas](Notes-and-Ideas) | Write down ideas and prompts, and keep clips and pictures with them |
 
 ## Start here

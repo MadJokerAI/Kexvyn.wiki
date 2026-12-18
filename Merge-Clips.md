@@ -21,11 +21,22 @@ It's part of the [Video page](Video): click **Merge / Edit** above the list. **S
 ![The buttons above the timeline](images/merge-controls.png)
 
 - **▶** (1) plays the selected clip. The **handle** (the line over the clips) shows where you are: drag it along all the clips, or move it with the **arrow keys** (**Shift**: one second at a time). Click it to play from there.
-- **Play all** (2) plays the whole merged video, with its transitions.
-- **Split** (3) turns the handle into **scissors**. Put them where you want to cut and click: the clip becomes two pieces, each with its own row in the list. Click **Split** again to get the play handle back.
+- **Play all** (2) plays the ticked clips one after another, right away. The transitions show as plain cuts.
+- **Preview with transitions** (3) shows the merged video as it will be, with transitions, logo, text, colours and sound. See [below](#preview-with-transitions).
+- **Split** (4) turns the handle into **scissors**. Put them where you want to cut and click: the clip becomes two pieces, each with its own row in the list. Click **Split** again to get the play handle back.
 - **Trim** a clip by dragging the left or right side of its block. The row in the list shows the part that's used, for example `from 1.0 s`.
-- **Undo** (4), or **Ctrl+Z**, takes back the last split, trim, paste or delete.
-- **Crossfade sound** (5): the sound fades along with each transition. When it's off, the sound cuts straight over in the middle of each one.
+- **Undo** (5), or **Ctrl+Z**, takes back the last split, trim, paste or delete.
+- **Crossfade sound** (6): the sound fades along with each transition. When it's off, the sound cuts straight over in the middle of each one.
+
+## Preview with transitions
+
+![The preview, in the middle of a fade](images/merge-preview.png)
+
+1. Tick at least two clips, and click the button with the **two circles**.
+2. Kexvyn makes a small, quick version of the merged video in the background. Long clips take a while. Close the window to cancel.
+3. It plays by itself. **Space** stops and plays, the slider jumps to another place, and **F** or a double-click shows it in full screen.
+
+If nothing has changed, the next click plays it again at once. The preview is smaller than the real video and has no smooth motion; the video you save gets full size and quality.
 
 ## Copy, paste and delete
 
