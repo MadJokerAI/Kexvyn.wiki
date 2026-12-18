@@ -16,6 +16,7 @@ It's made for people who create pictures and clips with AI, especially **ComfyUI
 | [Metadata](Metadata) | Read the ComfyUI prompt and settings of any file, and see all its hidden tags |
 | [Gallery](Gallery) | Keep your best pictures and clips in categories, together with the prompts that made them |
 | [Feed](Feed) | Watch your ComfyUI output folders, and see new pictures and clips as soon as they're made |
+| [Notes & Ideas](Notes-and-Ideas) | Write down ideas and prompts, and keep clips and pictures with them |
 
 ## Start here
 

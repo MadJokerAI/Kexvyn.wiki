@@ -8,6 +8,7 @@ Click **Settings** at the top right.
 
 - **Appearance**: **Dark**, **Light**, or **Same as system**, which follows the choice in your computer's settings.
 - **Metadata page** and **Gallery page**: untick **Show the ComfyUI settings** to show only the prompts.
+- **Merged clip badge**: the colours of the merge mark on merged clips in the Gallery. **Ring colour…** sets the ring, which fades to dark like the Kexvyn logo, and **Symbol colour…** the merge symbol. **Default** brings back the blue.
 - **Updates** (Windows): **Check for updates**, or tick **Check for updates when Kexvyn starts**. When there's a new version, Kexvyn offers to **Download and install** it. On Mac and Linux, download the new file from the [Releases page](https://github.com/MadJokerAI/Kexvyn/releases).
 
 ## About
@@ -16,7 +17,7 @@ Click **Settings** at the top right.
 
 ## Tips
 
-- **Drag and drop** works everywhere: videos, pictures and logos can be dropped straight onto the window.
+- **Drag and drop** works everywhere: videos, pictures and logos can be dropped straight onto the window. Hold a dragged file over a page button at the top, and that page opens, so you can drop it there.
 - **Your originals are safe.** Kexvyn always saves a new file with an ending such as `_logo`, and never changes the file you started with.
 - **Many files at once.** Everything you set up is used for every ticked file, so you can finish a whole batch with one click.
 - **Before posting online**, use **Remove all** on the Metadata tab if you don't want others to read your prompt.

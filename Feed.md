@@ -27,3 +27,4 @@ The Feed **watches your ComfyUI output folders**. New pictures and clips show up
 2. **Open** opens the file; **Show in folder** shows it in its folder.
 3. Choose a gallery under **Add to gallery folder** (1) and click **Add to Gallery** (2). Select several files (hold **Ctrl** or **Shift**) to add them all at once.
 4. Added one by mistake? **Remove from (gallery name)** (3) takes it out again.
+5. **Add to note…** puts a copy of the selected files in a note on the [Notes & Ideas](Notes-and-Ideas) page, or starts a new note with them.

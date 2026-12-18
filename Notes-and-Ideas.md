@@ -1,0 +1,32 @@
+# Notes & Ideas
+
+**Notes & Ideas** is a place for your ideas: a prompt to try, a plan for the next video, or what worked last time. Each note can keep **clips and pictures** with it.
+
+## Where your notes are saved
+
+The first time you open the page, Kexvyn asks **Where should your notes be saved?**
+
+- **In the Gallery**: the notes get a **Notes** folder of their own inside your gallery folder, so they don't mix with the gallery.
+- **Choose a folder…**: any folder you like.
+
+You can change it later with **Choose where notes are saved…** at the bottom of the page.
+
+## Write a note
+
+![The Notes & Ideas page](images/notes-page.png)
+
+1. Click **New note** (1), or press **Ctrl+N**.
+2. Give it a **Title** and write in the big box (2). Everything is **saved as you type**: there's no Save button.
+3. Your notes are listed on the left, newest first. **Search notes** finds a word in any title or text.
+4. **Delete** moves the note, with its clips and pictures, to your Recycle Bin.
+
+## Clips and pictures in a note
+
+Under **Clips and pictures** (3):
+
+- Click **Add clip or picture…**, or drag files onto the page from File Explorer.
+- Kexvyn keeps a **copy** with the note, so it stays even when the original is moved or deleted.
+- **Open** opens it (or double-click it), and **Show in folder** shows where the copy is.
+- **Remove from note** moves the note's copy to the Recycle Bin. The original file is not touched.
+
+**From the Gallery or the Feed**, click **Add to note…** and pick a note, or **New note** to start one with the file. You can also drag a thumbnail and hold it over the **Notes & Ideas** button at the top until the page opens, then drop it on the note.

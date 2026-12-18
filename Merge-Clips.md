@@ -61,6 +61,14 @@ The merged video gets the size of the **first** clip. If a clip has another size
 ## Save the merged video
 
 1. Click **Merge** (where **Start** usually is).
-2. Kexvyn asks where to save: **Next to the original clips**, or **Choose a folder…** Then click **Merge** again.
+2. Kexvyn asks for a **File name** and where to save:
+   - **Add to the Gallery**: the merged video becomes a new item in your [Gallery](Gallery). This is picked for you when any of the clips came from the Gallery. With several gallery folders, choose one in the dropdown.
+   - **Choose a folder…**: saved in a folder you pick. Tick **Also add to the Gallery** to put a copy in the Gallery too.
+   - **Same folder as the first clip**: saved next to the first clip. It isn't offered when a clip came from the Gallery, so nothing is ever saved inside a gallery item.
+3. Click **Merge** again. With the Gallery, Kexvyn then asks for a category, just like when you [add a file](Gallery#add-a-file).
+
+In the Gallery, a merged video has a **merge mark** in its top right corner and shows the clips it was **made from**. See [Merged clips](Gallery#merged-clips).
+
+![Where to save the merged video](images/merge-save.png)
 
 The Logo, Text, Audio, Color, Metadata and Quality & Motion tabs work here too, just like with [Single / Batch](Video), and so does adding music or a voice on the Audio tab.

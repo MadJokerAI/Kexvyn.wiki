@@ -24,7 +24,7 @@ The Gallery keeps your best pictures and clips in **categories**, together with 
 
 - Click a category on the left (1) to see its files.
 - **+ Category** makes a new category, **+ Sub** a subcategory inside the chosen one. **Rename** and **Delete** change the chosen category (2).
-- Tick **Images** and **Videos** to choose what's shown.
+- Tick **Images** and **Videos** to choose what's shown. **Edited** and **Merged** show only files with edited versions, or only merged clips.
 - Drag the **Size** slider (3) to make the thumbnails bigger or smaller.
 
 ## See a file and its prompt
@@ -37,6 +37,7 @@ Click a file to see it on the right, with its **Positive** and **Negative** prom
 - **Rename file**: rename the gallery's copy (the file it was added from keeps its name)
 - **Source folder**: open the folder the file is in
 - **Metadata**: every hidden tag of the file
+- **Add to note…**: put a copy of the file in a note on the [Notes & Ideas](Notes-and-Ideas) page, or start a new note with it
 - **Remove**: moves the file to your Recycle Bin (on a network or removable drive, to a Trash folder inside the gallery folder). Changed your mind? Click **Undo**.
 
 > **Tip:** drag a file out of the Gallery onto another app. Drop a ComfyUI picture onto ComfyUI to open the workflow that made it.
@@ -63,6 +64,16 @@ Tick **Edited** (3) to see only the files that have edited versions.
    - **As a zip**: the same, packed in one zip file to share
 3. **Include versions** also takes the edited versions along (with All files and As a zip).
 4. Click **Export…** and choose where to save it.
+
+## Merged clips
+
+![A merged clip in the Gallery, with what it was made from](images/gallery-merged.png)
+
+When you merge clips on [Merge / Edit](Merge-Clips) and choose **Add to the Gallery**, the merged video becomes a gallery item of its own.
+
+- Its thumbnail has a **merge mark** in the top right corner (1). You can change the mark's colours in [Settings](Settings-and-tips).
+- **Made from** (2) lists the clips it was made of. Click an item number to jump to that item.
+- Tick **Merged** (3) to see only merged clips.
 
 ## Models and LoRAs
 

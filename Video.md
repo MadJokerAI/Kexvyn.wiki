@@ -26,14 +26,14 @@ The switch above the list chooses how they're saved: **Single / Batch** saves ev
    - **Size**: how big the logo is
    - **Distance from edge**: the space between the logo and the edge of the video
    - **Opacity**: how see-through it is
-   - **Rotation**: turns the logo; **Reset** puts it straight again
 4. Choose the **Position** with the 3×3 grid, or drag the logo in the preview.
-5. Choose a **Movement**:
+5. Choose a **Movement** from the dropdown:
    - **Still**: stays where you place it
    - **Slide**: moves from **Start** to **End** across the video
    - **Slide 2**: slides from Start to End and fades out, then another fades in at **Appear** and slides to **Finish**
-   - **Drift**: slowly circles the place you chose
+   - **Drift**: slowly circles the place you chose; a dashed box in the preview shows how far it goes
    - **Bounce**: bounces inside a dashed box; drag the box or its corners in the preview
+6. **Rotation**, under Movement, turns the logo; **Reset** puts it straight again.
 
 > **Tip:** with Slide and Slide 2, click **Start**, **End**, **Appear** or **Finish** first, then pick a place on the grid for it.
 
@@ -48,6 +48,12 @@ The switch above the list chooses how they're saved: **Single / Batch** saves ev
    - **Distance from edge**: room between the box and the edge of the video
 3. Click the colour squares to choose the colour of the **Text** and the **Box**. The slider next to each sets how see-through it is. Set the box to 0% to show only the text.
 4. **Position**, **Movement** and **Rotation** work just like on the [Logo tab](#logo).
+5. **Shape** gives the text a shape. Pick one in the small dropdown, then drag the slider; in the middle the text is straight:
+   - **Bend**: right arches the text up, left curves it down like a smile
+   - **Wave**: the text rides waves; the further from the middle, the higher they are. Right starts them going up, left going down
+   - **3D**: the letters stand out with depth, in a darker shade of the text colour. Right puts the depth toward the bottom right, left toward the bottom left
+
+   The box follows the shape, and the saved video looks just like the preview.
 
 ## Audio
 
@@ -62,7 +68,8 @@ The switch above the list chooses how they're saved: **Single / Batch** saves ev
 2. **Volume of the added audio**: how loud it is next to the clip's own sound.
 3. **Starts at**: when in the video it begins.
 4. **Plays for**: how long it plays.
-5. **Remove** takes the added audio away again.
+5. Untick **On** to leave the added audio out of the preview and the saved video for now, without removing it. Tick it again to bring it back.
+6. **Remove** takes the added audio away again.
 
 ## Color
 
