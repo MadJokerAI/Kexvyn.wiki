@@ -98,3 +98,16 @@ Click **Search** (or press **Ctrl+F**) and type a word, for example a character 
 - **All folders** searches every gallery folder on the list, not only the one shown.
 
 > **Tip:** don't need the ComfyUI settings in the Gallery? Turn them off in [Settings](Settings-and-tips) under **Gallery page**.
+
+## Updates and lost files
+
+Updates never change or remove your Gallery folders, and you can go back to an older version and keep using them.
+
+If something gets lost anyway, nothing is gone for good:
+
+- **The list was deleted:** the Gallery puts it back by itself the next time it opens, with your categories, prompts and edited versions. The bottom-left corner says how many items were put back.
+- **The list is damaged:** the Gallery says so. Open the folder list at the top and pick **Rebuild "folder name"…**. Kexvyn looks through the item folders and puts every clip and picture back. Nothing is deleted: the old list is kept as `gallery.json.before-rebuild`.
+- **A folder you put back by hand** (for example from the Recycle Bin) shows up again by itself.
+- **An item's own info file is missing or damaged:** the item still shows its prompts, read from the clip or picture itself, with a warning under its name. Click **Rebuild now** in the warning to write a new info file. The damaged one is kept as `info-damaged.json`.
+
+Each change also keeps a spare copy of the list, `gallery.json.bak`. Leave it in the folder: it's what lets Kexvyn bring everything back.

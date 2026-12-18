@@ -25,6 +25,16 @@ The Feed **watches your ComfyUI output folders**. New pictures and clips show up
 
 1. Click a file to see it larger on the right, with its **Positive** and **Negative** prompts. **Double-click the picture** to open the file.
 2. **Open** opens the file; **Show in folder** shows it in its folder.
-3. Choose a gallery under **Add to gallery folder** (1) and click **Add to Gallery** (2). Select several files (hold **Ctrl** or **Shift**) to add them all at once.
-4. Added one by mistake? **Remove from (gallery name)** (3) takes it out again.
+3. Choose a gallery under **Add to gallery folder** (1) and click **+ Gallery** (2). Select several files (hold **Ctrl** or **Shift**) to add them all at once.
+4. Added one by mistake? **− Gallery** (3) takes it out again. Point at it to see which gallery it's in.
 5. **Add to note…** puts a copy of the selected files in a note on the [Notes & Ideas](Notes-and-Ideas) page, or starts a new note with them.
+
+## Quick-Clip
+
+**Quick-Clip…** (4) saves the selected clips with one of your [presets](Video#presets), without opening the Video page or changing its settings.
+
+1. Select one or more clips. Pictures are left out: Quick-Clip is for clips.
+2. Click **Quick-Clip…** and pick a preset. The clips are saved in the background, where the preset's **Save** tab says. A clip from a Gallery goes in that item's versions folder.
+3. The line under the buttons says when they're done, for example "2 clips saved with Logo top right".
+
+No presets yet? The menu takes you to the Video page to make one.

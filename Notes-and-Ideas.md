@@ -30,3 +30,12 @@ Under **Clips and pictures** (3):
 - **Remove from note** moves the note's copy to the Recycle Bin. The original file is not touched.
 
 **From the Gallery or the Feed**, click **Add to note…** and pick a note, or **New note** to start one with the file. You can also drag a thumbnail and hold it over the **Notes & Ideas** button at the top until the page opens, then drop it on the note.
+
+## Updates and lost files
+
+Updates never change or remove your notes. Each note also keeps a spare copy of itself (`note.json.bak`).
+
+- **A note's file was deleted or damaged:** the note comes back by itself the next time you open Notes & Ideas, with its text and files. A line under **Saved in…** says how many notes were recovered. A damaged file is kept as `note-damaged.json`.
+- **Both copies are gone:** a note folder that still has its clips or pictures comes back as **Recovered note**, with those files.
+
+Nothing is ever deleted when a note is recovered.

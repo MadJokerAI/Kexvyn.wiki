@@ -13,8 +13,19 @@ The switch above the list chooses how they're saved: **Single / Batch** saves ev
 1. Click **+ Add video**, or drag videos onto the window.
 2. Tick the videos you want to save. Untick one to skip it.
 3. Click a video to see it in the preview.
-4. **Metadata** shows every hidden tag of the selected video. **Clear** empties the list.
+4. **Clear** empties the list. To see every hidden tag of a video, right-click it and pick **Metadata**.
 5. **Single / Batch** or **Merge / Edit**: save each video on its own, or [merge them into one](Merge-Clips).
+
+The **Preset** dropdown (3) is explained under [Presets](#presets) below.
+
+## Presets
+
+A preset keeps the Video page's settings under a name: logo, text, colour, sound, size and where to save. Use one when you often save clips the same way, for example one for each place you share them.
+
+- **Make one:** set everything up, open the **Preset** dropdown beside **+ Add video** and pick **Save current settings as new preset…**. Give it a name.
+- **Use one:** pick its name in the dropdown. The page is set from it, logo included.
+- **Change one:** pick it, change the settings, then pick **Update "name" with the current settings**. **Rename** and **Delete** are in the same list.
+- Presets work in **Single / Batch** and **Merge / Edit**. On the [Feed](Feed) page, **Quick-Clip** saves clips with a preset in one click. Tick **Quick-Clip adds "name" clips to the Gallery** to have those clips offered to the [Gallery](Gallery) afterwards.
 
 ## Logo
 
