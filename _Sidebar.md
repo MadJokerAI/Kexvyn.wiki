@@ -12,6 +12,8 @@
 - [Prompts](Prompts)
 - [Notes & Ideas](Notes-and-Ideas)
 
+**[What's new in the next version](Next-version)**
+
 **[Settings and tips](Settings-and-tips)**
 
 **[Privacy](Privacy)**
