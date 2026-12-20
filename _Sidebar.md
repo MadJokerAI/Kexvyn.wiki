@@ -9,6 +9,7 @@
 - [Metadata](Metadata)
 - [Gallery](Gallery)
 - [Feed](Feed)
+- [Prompts](Prompts)
 - [Notes & Ideas](Notes-and-Ideas)
 
 **[Settings and tips](Settings-and-tips)**

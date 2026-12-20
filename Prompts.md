@@ -1,0 +1,57 @@
+# Prompts
+
+> **Coming in the next version.** The Prompts page isn't in Kexvyn 0.7.0 yet.
+
+**Prompts** keeps the prompts you want to use again. Each one has a **positive** and a **negative** prompt, a title, and copies of pictures and clips made with it, so you can see what it gives.
+
+## Where your prompts are saved
+
+The first time Kexvyn starts, it asks where your Gallery, notes, projects and prompts are kept: one folder for everything, or a folder for each. If you haven't chosen a folder for prompts, the Prompts page asks:
+
+- **In Documents**: the prompts get a folder of their own there, called **Kexvyn Prompts**.
+- **Choose a folder…**: any folder you like.
+
+You can change it later with **Change folder…** at the bottom of the page, or in Settings, under **Folders**. Prompts you already have stay in the old folder.
+
+## Save a prompt from a picture or clip
+
+This is the quickest way. Click **+ Prompt** on the **Feed**, in the **viewer** or in the **Gallery**.
+
+1. Pick a **category** and a **subcategory**, or type the name of a new one. Kexvyn suggests the ones you used last.
+2. Click **Save**. The button turns green for a moment when it's saved.
+
+The positive and negative prompts that ComfyUI stored in the file are filled in, and a **copy** of the file is kept with them. If the file has no prompt stored in it, you get an empty one to write in.
+
+If you select several files on the Feed, those with the same prompts share one saved prompt.
+
+## Write a prompt yourself
+
+1. Click **New prompt**, or press **Ctrl+N**.
+2. Give it a **title**, and write the **positive** and **negative** prompt. Everything is **saved as you type**.
+3. Click **Add files…**, or drop pictures and clips on the page, to keep copies of them with the prompt.
+
+The small copy button above each prompt puts the whole text on the clipboard, ready to paste into ComfyUI.
+
+**Right-click a picture or clip** in a prompt for two more choices:
+
+- **Use its prompts** fills in the prompts stored in that file. If you have already written something, choose **Add below** or **Overwrite**.
+- **Show its prompts** opens them in a small window, so you can copy parts of them while you write.
+
+## Categories and subcategories
+
+- **+ Category** makes a new category. Select a category and click **+ Subcategory** to make one inside it.
+- **Move a prompt:** pick its category and subcategory in the boxes under its title, or drag its card onto one in the list.
+- Click a category to see all its prompts, also those in its subcategories.
+- **Rename** and **Delete** are for the one you selected. **Deleting a category never deletes your prompts**: they stay, without that category.
+
+**Search prompts** looks in titles, prompts, categories and file names, in every category.
+
+## Delete a prompt
+
+**Delete** above the cards moves the prompt, with its copies, to the Recycle Bin. **Undo** puts it back, until you close Kexvyn. Your original files are not touched.
+
+## Which prompt does Kexvyn read?
+
+Kexvyn reads what ComfyUI stored in the file. It doesn't guess from the picture. If a workflow has several texts, a node titled **Positive** or **Prompt** goes first. After that, Kexvyn follows the sampler's **positive** and **negative** connections.
+
+If the wrong text shows up, give the right node the title **Positive** in ComfyUI. Pictures you make after that are read correctly.
