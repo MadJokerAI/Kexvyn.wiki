@@ -2,15 +2,47 @@
 
 ## Settings
 
-Click **Settings** at the top right.
+Click **Settings** at the top right. The list on the left has five sections.
 
-![The Settings window](images/settings.png)
+### General
 
-- **Appearance**: **Dark**, **Light**, or **Same as system**, which follows the choice in your computer's settings.
-- **Metadata page** and **Gallery page**: untick **Show the ComfyUI settings** to show only the prompts.
-- **Merged clip badge**: the colours of the merge mark on merged clips in the Gallery. **Ring colour…** sets the ring, which fades to dark like the Kexvyn logo, and **Symbol colour…** the merge symbol. **Default** brings back the blue.
-- **Feed page**: what a **double-click** on a file opens: **Kexvyn's [viewer](Feed#the-viewer)** or the **Windows program** for it. **Ask where to save an edited picture** decides if the viewer's **Save** asks first. When it doesn't ask, choose **As a new file** or **Over the original**.
-- **Updates** (Windows): **Check for updates**, or tick **Check for updates when Kexvyn starts**. When there's a new version, Kexvyn offers to **Download and install** it. On Mac and Linux, download the new file from the [Releases page](https://github.com/MadJokerAI/Kexvyn/releases).
+![The General section](images/settings-general.png)
+
+- **Start page**: the page Kexvyn opens with, or the one you used last.
+- **When a job is done**: do nothing, play a sound, or open the folder with the saved file.
+- **Metadata tab at start**: as you left it, or always **Keep** or **Remove all**.
+- **Updates** (Windows): **Check for updates**, or tick **Check when Kexvyn starts**. When there's a new version, Kexvyn offers to **Download and install** it. On Mac and Linux, download the new file from the [Releases page](https://github.com/MadJokerAI/Kexvyn/releases).
+
+### Appearance
+
+![The Appearance section](images/settings-appearance.png)
+
+- **Theme**: **Dark**, **Light**, or **Same as system**, which follows the choice in your computer's settings.
+- **Order of the pages**: select a page and click **Move up** or **Move down** to change the order of the buttons at the top.
+- **Show ComfyUI settings**: untick a page to show only the prompts there.
+- **Badge on merged clips**: the colours of the merge mark in the Gallery. **Default** brings back the blue.
+
+### Viewer
+
+![The Viewer section](images/settings-viewer.png)
+
+- **Double-click opens**: **Kexvyn's [viewer](Feed#the-viewer)**, or **The Windows program** for the file.
+- **Size of the viewer** and **Place on the screen**: how large it opens, and where.
+- **Sound** and **Volume at start**: whether clips play with sound, and how loud.
+
+### Saving & deleting
+
+![The Saving and deleting section](images/settings-saving-deleting.png)
+
+- **Saving edited pictures**: whether the viewer's **Save** asks where to save. **When it doesn't ask**, it saves as a new file or over the original.
+- **Deleting files**: tick **Ask before deleting a file** to be asked each time. Deleted files go to the Recycle Bin, and **Undo** puts them back.
+
+### Folders
+
+![The Folders section](images/settings-folders.png)
+
+- Where your **Gallery**, **Notes & Ideas**, **Projects** and **Prompts** are kept. Changing a folder moves nothing: what you have stays in the old folder, and shows again if you choose it again.
+- **Merged clips go to**: the first clip's folder, a folder you choose, or the Gallery.
 
 ## About
 
@@ -19,9 +51,9 @@ Click **Settings** at the top right.
 ## Tips
 
 - **Drag and drop** works everywhere: videos, pictures and logos can be dropped straight onto the window. Hold a dragged file over a page button at the top, and that page opens, so you can drop it there.
-- **Your originals are safe.** Kexvyn saves a new file with an ending such as `_logo`, and leaves the file you started with alone. The one exception is **Edit** in the Feed's viewer: there you can choose to save over the original, and Kexvyn asks first unless you've turned that off.
+- **Your originals are safe.** Kexvyn saves a new file with an ending such as `_logo`, and leaves the file you started with alone. The one exception is editing a picture in the viewer: there you can choose to save over the original, and Kexvyn asks first unless you've turned that off.
 - **Many files at once.** Everything you set up is used for every ticked file, so you can finish a whole batch with one click.
-- **Before posting online**, use **Remove all** on the Metadata tab if you don't want others to read your prompt.
+- **Before posting online**, use [Share copy…](Feed#share-a-copy-without-your-prompt), or **Remove all** on the Metadata tab, if you don't want others to read your prompt.
 
 ## Something went wrong?
 

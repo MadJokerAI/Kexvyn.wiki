@@ -16,4 +16,4 @@ The Metadata page reads the **prompt and settings** that ComfyUI saved inside a 
 - **Metadata** opens a window with **every** hidden tag of the file, read with ExifTool. Use **A−** and **A+** to change the text size.
 - **Save to gallery** keeps a copy of the file, with its prompts, in your [Gallery](Gallery).
 
-> **Tip:** don't need the ComfyUI settings? Turn them off in [Settings](Settings-and-tips) under **Metadata page**.
+> **Tip:** don't need the ComfyUI settings? Turn them off in [Settings](Settings-and-tips) under **Appearance**.

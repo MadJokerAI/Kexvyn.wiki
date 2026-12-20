@@ -1,11 +1,9 @@
-# What's new in the next version
-
-> **Not in the download yet.** The other pages of this guide describe Kexvyn 0.7.0. This page lists what comes after it.
+# What's new in 0.8.0
 
 ## Two new pages
 
 - **[Prompts](Prompts)** keeps prompts to use again, in categories, with copies of pictures and clips made with them.
-- **Projects** keeps your work in **Merge / Edit**, so you can go on with it later.
+- **[Projects](Projects)** keeps your work in **Merge / Edit**, so you can go on with it later.
 
 ### Projects
 

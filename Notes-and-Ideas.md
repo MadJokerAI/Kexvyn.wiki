@@ -4,7 +4,7 @@
 
 ## Where your notes are saved
 
-The first time you open the page, Kexvyn asks **Where should your notes be saved?**
+The first time Kexvyn starts, it asks [where to keep your files](Getting-started#the-first-start). If you haven't chosen a folder for notes, the page asks **Where should your notes be saved?**
 
 - **In the Gallery**: the notes get a **Notes** folder of their own inside your gallery folder, so they don't mix with the gallery.
 - **Choose a folder…**: any folder you like.
@@ -26,10 +26,18 @@ Under **Clips and pictures** (3):
 
 - Click **Add clip or picture…**, or drag files onto the page from File Explorer.
 - Kexvyn keeps a **copy** with the note, so it stays even when the original is moved or deleted.
-- **Open** opens it (or double-click it), and **Show in folder** shows where the copy is.
+- **Open** opens it in Kexvyn's [viewer](Feed#the-viewer) (or double-click it), where pictures can be edited, and **Show in folder** shows where the copy is.
 - **Remove from note** moves the note's copy to the Recycle Bin. The original file is not touched.
 
-**From the Gallery or the Feed**, click **Add to note…** and pick a note, or **New note** to start one with the file. You can also drag a thumbnail and hold it over the **Notes & Ideas** button at the top until the page opens, then drop it on the note.
+Drag the line between the text and the thumbnails to give one of them more room.
+
+## + Note
+
+![The Add to note window](images/add-note.png)
+
+Click **+ Note** on the Feed, in the viewer or in the Gallery. Under **Add to**, keep **New note** and give it a title and a text, or choose one of your saved notes. Then click **Save**.
+
+You can also drag a thumbnail and hold it over the **Notes & Ideas** button at the top until the page opens, then drop it on the note.
 
 ## Updates and lost files
 

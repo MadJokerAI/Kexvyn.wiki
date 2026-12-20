@@ -1,14 +1,14 @@
-# Images
+# Image
 
-The Images page has the same Logo, Text, Color and Metadata tools as the [Video page](Video), made for pictures. It also has its own **Format & Size** tab. The Images page keeps its own list and settings, separate from the Video page.
+The Image page has the same Logo, Text, Color and Metadata tools as the [Video page](Video), made for pictures. It also has its own **Format & Size** tab. The Image page keeps its own list and settings, separate from the Video page.
 
 ## Add pictures
 
-1. Open **Images** and click **+ Add images**, or drag pictures onto the window. If you drop a picture on another page, Kexvyn asks whether it's a logo or a picture for the Images page.
+1. Open **Image** and click **+ Add images**, or drag pictures onto the window. If you drop a picture on another page, Kexvyn asks whether it's a logo or a picture for the Image page.
 2. Tick the pictures you want to save.
 3. Set up the [Logo](Video#logo), [Text](Video#text), [Color](Video#color) and [Metadata](Video#metadata) tabs just like for videos. A picture can't move, so there's no Movement choice.
 
-> **Metadata tip:** on the Images page, **Keep** has an extra tick box, **Remove the location (GPS)**. It keeps everything else but not where the picture was taken.
+> **Metadata tip:** on the Image page, **Keep** has an extra tick box, **Remove the location (GPS)**. It keeps everything else but not where the picture was taken.
 
 ## Format & Size
 

@@ -18,6 +18,8 @@ The Feed **watches your ComfyUI output folders**. New pictures and clips show up
 - The newest files are at the top (1). A small badge in the corner shows if it's a **picture** or a **clip**.
 - A **green tick** next to the name means the file is already in a gallery.
 - Choose the thumbnail size with **Small**, **Medium**, **Large** or **Custom** (2). Custom shows a slider.
+- **Spacing** sets the space between the thumbnails.
+- Untick **Filenames** to hide the names. The pictures then sit closer together; hold the mouse over one to see its name.
 
 ## Look closer and add to the Gallery
 
@@ -27,7 +29,20 @@ The Feed **watches your ComfyUI output folders**. New pictures and clips show up
 2. **Open** opens the file in your computer's own program for it; **Show in folder** shows it in its folder.
 3. Choose a gallery under **Add to gallery folder** (1) and click **+ Gallery** (2). Select several files (hold **Ctrl** or **Shift**) to add them all at once.
 4. Added one by mistake? **− Gallery** (3) takes it out again. Point at it to see which gallery it's in.
-5. **Add to note…** puts a copy of the selected files in a note on the [Notes & Ideas](Notes-and-Ideas) page, or starts a new note with them.
+5. **+ Note** puts a copy of the selected files in a note: a new one, or one you already have. See [Notes & Ideas](Notes-and-Ideas).
+6. **+ Prompt** saves the prompt stored in the file on the [Prompts](Prompts) page, with a copy of the file.
+7. **Delete** moves your own files to the Recycle Bin (Trash on Mac and Linux). **Undo** puts them back. Copies in a gallery or a note are not touched.
+
+The **+** buttons turn green for a moment when the file is saved.
+
+## Share a copy without your prompt
+
+ComfyUI stores your prompt and workflow inside each file, so anyone you send it to can read them. **Share copy…** saves a copy without them, and without other hidden data.
+
+1. Select one or more files and click **Share copy…**.
+2. Choose where to save.
+
+The picture or clip itself stays exactly the same, and so does your own file. The button is in the viewer (**Share**) and in the Gallery too.
 
 ## Quick-Clip
 
@@ -41,22 +56,40 @@ No presets yet? The menu takes you to the Video page to make one.
 
 ## The viewer
 
-**Double-click** a file to see it large, in a window inside Kexvyn. Clips play by themselves, without sound.
+The viewer isn't a normal picture viewer: it's made for **AI pictures and clips**. You can read the prompt, touch up a picture, keep it, and share it without the prompt, all in one place.
+
+**Double-click** a file to open it. The viewer also opens files from the [Gallery](Gallery), [Notes & Ideas](Notes-and-Ideas) and [Prompts](Prompts).
 
 ![The viewer, with its buttons along the top](images/feed-viewer.png)
 
-- **‹** and **›** (1), the **arrow keys** or the **mouse wheel** show the previous and next file, in the Feed's order.
-- **The grip** (2): drag it to ComfyUI, a folder or another program to copy the file there. A picture that fits the window can be dragged by the picture itself too.
-- **+ Gallery** and **− Gallery** (3) work just like on the Feed. A green tick means the file is already in a gallery.
-- **Edit** (4) opens the tools to [correct a picture](#edit-a-picture).
-- **Zoom** with **Ctrl** and the mouse wheel, or **+** and **−**. Drag to move around, and press **0** to fit the window again.
+- The **arrow keys** or the **mouse wheel** show the previous and next file.
+- **The grip** (1): drag it to ComfyUI, a folder or another program to copy the file there. A picture that fits the window can be dragged by the picture itself too.
+- **+ Gallery**, **− Gallery**, **+ Note** and **+ Prompt** (2) work just like on the Feed. A green tick means the file is already in a gallery.
+- **Prompt** (3) shows the file's [prompt and settings](#read-the-prompt).
+- **The pencil** (4) opens the tools to [correct a picture](#edit-a-picture).
+- **Quick-Clip** saves a clip with one of your presets.
+- **Share** (5) saves a [copy without your prompt](#share-a-copy-without-your-prompt).
+- **?** (6) lists all the keys.
+- **Zoom** with **Ctrl** and the mouse wheel, or **+** and **−**. Drag to move around. Press **1** for the picture's real size, and **0** to fit the window again.
 - **F** or a double-click shows it in full screen. **Esc** leaves full screen, then closes the viewer.
 
-> Would you rather use your own program? In [Settings](Settings-and-tips#settings), choose the **Windows program** for a double-click.
+> Would you rather use your own program? In [Settings](Settings-and-tips#settings), under **Viewer**, choose **The Windows program**.
+
+### Read the prompt
+
+![The Prompt panel beside the picture](images/viewer-prompt.png)
+
+Click **Prompt** (1) or press **P**. The panel (2) shows the **Positive** and **Negative** prompt, each with a copy button. Click **Settings** at the bottom for the model, LoRA, seed and so on.
+
+### Play clips
+
+![A clip in the viewer, with its bar](images/viewer-clip.png)
+
+Clips play by themselves, round and round. Move the mouse over the clip to see its bar (1): pause, jump to another place, turn the sound on or off, and set the volume. A **click** on the clip or **Space** pauses it, and **M** turns the sound on and off.
 
 ## Edit a picture
 
-Click **Edit** in the viewer. It works on pictures, not clips. Nothing is saved until you choose a Save button.
+Click the **pencil** in the viewer. It works on pictures, not clips, also those in the Gallery and in your notes. Nothing is saved until you choose a Save button.
 
 ![The Edit panel beside the picture](images/feed-edit.png)
 

@@ -17,11 +17,22 @@ Download Kexvyn from the [Releases page](https://github.com/MadJokerAI/Kexvyn/re
 2. Right-click it, choose **Properties → Permissions**, and tick **Allow executing file as program**.
 3. Double-click it to start.
 
+## The first start
+
+![The window that asks where to keep your files](images/first-start.png)
+
+The first time, Kexvyn asks where to keep your Gallery, notes, projects and prompts:
+
+- **One folder for everything**: each gets a folder of its own in it.
+- **Choose each folder**: pick a folder for each one.
+
+Click **Later** to decide another time. You can change the folders in [Settings](Settings-and-tips#settings), under **Folders**.
+
 ## A quick tour
 
 ![The main parts of the Kexvyn window](images/start-tour.png)
 
-1. **Page buttons**: switch between Video, Images, Metadata, Gallery and Feed. **Settings** and **About** are at the right end.
+1. **Page buttons**: switch between the pages, from Video to Metadata. **Settings** and **About** are at the right end.
 2. **Your files**: the videos or pictures you're working on. Tick the ones to save. On the Video page, **Single / Batch** saves each video as its own file, and **Merge / Edit** joins them into one.
 3. **Tabs**: the tools for the page, such as Logo, Text, Audio and Color.
 4. **Preview**: shows what the finished file will look like while you change things.
@@ -37,6 +48,6 @@ Download Kexvyn from the [Releases page](https://github.com/MadJokerAI/Kexvyn/re
 4. Watch the result in the preview, or click **▶** to play it.
 5. Click **Start** (2). The finished video is saved next to the original, with `_logo` at the end of its name. You can change this on the [Save tab](Video#save).
 
-> **Tip:** you can drop a picture onto the window too. Kexvyn asks whether it's a logo or a picture for the Images page.
+> **Tip:** you can drop a picture onto the window too. Kexvyn asks whether it's a logo or a picture for the Image page.
 
 Next: learn everything on the [Video page](Video).

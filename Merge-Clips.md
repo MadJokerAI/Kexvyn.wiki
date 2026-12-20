@@ -28,6 +28,16 @@ It's part of the [Video page](Video): click **Merge / Edit** above the list. **S
 - **Undo** (5), or **Ctrl+Z**, takes back the last split, trim, paste or delete.
 - **Crossfade sound** (6): the sound fades along with each transition. When it's off, the sound cuts straight over in the middle of each one.
 
+## Change the sound along a clip
+
+![The sound lines on the timeline](images/merge-sound.png)
+
+1. Click **Sound** (1). Every clip on the timeline (2) shows a line: how loud it is from start to end.
+2. **Click the line** to make a point, and **drag a point** up for louder or down for quieter. Between two points the sound glides from one to the other.
+3. Click **Sound** again when you're done, to move and trim clips as before.
+
+Or **right-click** a clip: **Fade in** and **Fade out** start or end it softly, **Set volume…** sets the whole clip, and **Reset sound** brings back the original. **Undo** takes back a change.
+
 ## Preview with transitions
 
 ![The preview, in the middle of a fade](images/merge-preview.png)
@@ -46,6 +56,12 @@ Select a clip or piece on the timeline, then:
 - **Delete** removes it. **Undo** brings it back.
 
 Right-click a clip for the same: **Copy**, **Paste after** and **Delete**, plus **Show in folder** and **Leave out of the merge**.
+
+## Save it as a project
+
+![Open project and Save project](images/merge-project.png)
+
+**Save project…** (2) keeps all your work on the timeline, and **Open project…** (1) brings it back another day. See [Projects](Projects).
 
 ## Clips of another size
 

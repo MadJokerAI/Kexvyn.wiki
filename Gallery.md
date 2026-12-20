@@ -33,20 +33,22 @@ The Gallery keeps your best pictures and clips in **categories**, together with 
 
 Click a file to see it on the right, with its **Positive** and **Negative** prompts and its **Settings**. Use the copy icons to copy them.
 
-- **Open**: open the file in your usual player or viewer
-- **Rename file**: rename the gallery's copy (the file it was added from keeps its name)
+- **Open**: open the file in Kexvyn's [viewer](Feed#the-viewer), where you can edit pictures too
+- **Rename**: rename the gallery's copy (the file it was added from keeps its name)
 - **Source folder**: open the folder the file is in
 - **Metadata**: every hidden tag of the file
-- **Add to note…**: put a copy of the file in a note on the [Notes & Ideas](Notes-and-Ideas) page, or start a new note with it
-- **Remove**: moves the file to your Recycle Bin (on a network or removable drive, to a Trash folder inside the gallery folder). Changed your mind? Click **Undo**.
+- **+ Note**: put a copy of the file in a note on the [Notes & Ideas](Notes-and-Ideas) page, or start a new note with it
+- **+ Prompt**: save its prompt on the [Prompts](Prompts) page, with a copy of the file
+- **Share copy…**: save a [copy without the prompt](Feed#share-a-copy-without-your-prompt) and other hidden data
+- **Delete**: moves the file to your Recycle Bin (on a network or removable drive, to a Trash folder inside the gallery folder). Changed your mind? Click **Undo**.
 
 > **Tip:** drag a file out of the Gallery onto another app. Drop a ComfyUI picture onto ComfyUI to open the workflow that made it.
 
 ## Edit, versions and export
 
-![Edit in Images, Export and the Edited filter](images/gallery-edit.png)
+![Edit in Image, Export and the Edited filter](images/gallery-edit.png)
 
-**Edit in Video** or **Edit in Images** (1) sends the file to that page, so you can add a logo, text, colours and so on. When you save, Kexvyn asks where the edited file should go:
+**Edit in Video** or **Edit in Image** (1) sends the file to that page, so you can add a logo, text, colours and so on. When you save, Kexvyn asks where the edited file should go:
 
 - **In the gallery item**: it's kept with the original, in a versions folder inside the item. You see it under **Versions**, below the buttons. Click a version to use the buttons on it (Open, Export, Edit and so on).
 - **Choose a folder…**: it's saved somewhere else, and the gallery stays as it was.
@@ -97,7 +99,7 @@ Click **Search** (or press **Ctrl+F**) and type a word, for example a character 
 - **This file** searches the prompt of the selected file.
 - **All folders** searches every gallery folder on the list, not only the one shown.
 
-> **Tip:** don't need the ComfyUI settings in the Gallery? Turn them off in [Settings](Settings-and-tips) under **Gallery page**.
+> **Tip:** don't need the ComfyUI settings in the Gallery? Turn them off in [Settings](Settings-and-tips) under **Appearance**.
 
 ## Updates and lost files
 

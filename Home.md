@@ -12,11 +12,12 @@ It's made for people who create pictures and clips with AI, especially **ComfyUI
 |---|---|
 | [Video](Video) | Add a logo or text, change the sound and colours, clean the metadata, make motion smoother, and save many videos in one go |
 | [Merge / Edit](Merge-Clips) | Split, trim and arrange clips on a timeline, and join them into one video with a transition at every cut |
-| [Images](Images) | The same tools for pictures, plus format, size, sharpening and canvas |
+| [Image](Images) | The same tools for pictures, plus format, size, sharpening and canvas |
 | [Metadata](Metadata) | Read the ComfyUI prompt and settings of any file, and see all its hidden tags |
 | [Gallery](Gallery) | Keep your best pictures and clips in categories, together with the prompts that made them |
-| [Feed](Feed) | Watch your ComfyUI output folders, see new pictures and clips as soon as they're made, look at them large, and touch up pictures |
-| [Prompts](Prompts) | Save prompts to use again, with pictures made with them (coming in the next version) |
+| [Feed](Feed) | Watch your ComfyUI output folders, see new pictures and clips as soon as they're made, read their prompts, touch up pictures, and share copies without the prompt |
+| [Projects](Projects) | Save your work in Merge / Edit, and go on with it later |
+| [Prompts](Prompts) | Save prompts to use again, with pictures made with them |
 | [Notes & Ideas](Notes-and-Ideas) | Write down ideas and prompts, and keep clips and pictures with them |
 
 ## Start here

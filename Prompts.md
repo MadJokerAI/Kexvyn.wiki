@@ -1,8 +1,14 @@
 # Prompts
 
-> **Coming in the next version.** The Prompts page isn't in Kexvyn 0.7.0 yet.
-
 **Prompts** keeps the prompts you want to use again. Each one has a **positive** and a **negative** prompt, a title, and copies of pictures and clips made with it, so you can see what it gives.
+
+![The Prompts page](images/prompts-page.png)
+
+1. Your **categories** and subcategories
+2. Your **prompts**, as cards with a picture
+3. The **title** and category of the selected prompt
+4. Its **positive** and **negative** prompt
+5. Its **pictures and clips**
 
 ## Where your prompts are saved
 
@@ -16,6 +22,8 @@ You can change it later with **Change folder…** at the bottom of the page, or 
 ## Save a prompt from a picture or clip
 
 This is the quickest way. Click **+ Prompt** on the **Feed**, in the **viewer** or in the **Gallery**.
+
+![The Save as a prompt window](images/add-prompt.png)
 
 1. Pick a **category** and a **subcategory**, or type the name of a new one. Kexvyn suggests the ones you used last.
 2. Click **Save**. The button turns green for a moment when it's saved.

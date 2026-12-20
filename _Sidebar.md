@@ -5,14 +5,15 @@
 **Pages**
 - [Video](Video)
 - [Merge / Edit](Merge-Clips)
-- [Images](Images)
+- [Image](Images)
 - [Metadata](Metadata)
 - [Gallery](Gallery)
 - [Feed](Feed)
+- [Projects](Projects)
 - [Prompts](Prompts)
 - [Notes & Ideas](Notes-and-Ideas)
 
-**[What's new in the next version](Next-version)**
+**[What's new in 0.8.0](Next-version)**
 
 **[Settings and tips](Settings-and-tips)**
 
