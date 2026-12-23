@@ -6,14 +6,14 @@ The Gallery keeps your best pictures and clips in **categories**, together with 
 
 ![Choosing a gallery folder](images/gallery-folders.png)
 
-1. The first time, click **Add folder…** (1) and choose or make a folder for your gallery.
-2. You can keep **several gallery folders**, for example one per project or one per style. Switch between them with the **Gallery folder** dropdown (2).
+1. The first time, click **Add** (1), pick **Folder…** and choose or make a folder for your gallery.
+2. You can keep **several gallery folders**, for example one per project or one per style. Switch between them with the **Gallery…** dropdown (2) at the top.
 
 ## Add a file
 
 ![Adding a clip to the Gallery](images/gallery-add.png)
 
-1. Click **+ Add file**, or drag a picture or clip onto the Gallery page. You can also add files from the [Metadata page](Metadata) (**Save to gallery**) or the [Feed](Feed).
+1. Click **Add** and pick **File…**, or drag a picture or clip onto the Gallery page. You can also add files from the [Metadata page](Metadata) (**Save to gallery**) or the [Feed](Feed).
 2. Choose a **Category**, or type a new name. A **Subcategory** is optional.
 3. For a clip, Kexvyn shows its **Start**, **Middle** and **End** frames.
 4. Click **Save**.
@@ -25,7 +25,7 @@ The Gallery keeps your best pictures and clips in **categories**, together with 
 - Click a category on the left (1) to see its files.
 - **+ Category** makes a new category, **+ Sub** a subcategory inside the chosen one. **Rename** and **Delete** change the chosen category (2).
 - Tick **Images** and **Videos** to choose what's shown. **Edited** and **Merged** show only files with edited versions, or only merged clips.
-- Drag the **Size** slider (3) to make the thumbnails bigger or smaller.
+- Pick the thumbnail **Size** (3): **Small**, **Medium**, **Large** or **Custom**, which shows a slider.
 
 ## See a file and its prompt
 
@@ -33,13 +33,17 @@ The Gallery keeps your best pictures and clips in **categories**, together with 
 
 Click a file to see it on the right, with its **Positive** and **Negative** prompts and its **Settings**. Use the copy icons to copy them.
 
-- **Open**: open the file in Kexvyn's [viewer](Feed#the-viewer), where you can edit pictures too
+Give an item a **title**, and write **Comments** about it (a dot shows when there's text). Search finds both.
+
+To add more clips or pictures to an item, click **+ To item**, or drop files on the item's details.
+
+- **View**: open the file in Kexvyn's [viewer](Feed#the-viewer), where you can edit pictures too
 - **Rename**: rename the gallery's copy (the file it was added from keeps its name)
 - **Source folder**: open the folder the file is in
 - **Metadata**: every hidden tag of the file
 - **+ Note**: put a copy of the file in a note on the [Notes & Ideas](Notes-and-Ideas) page, or start a new note with it
 - **+ Prompt**: save its prompt on the [Prompts](Prompts) page, with a copy of the file
-- **Share copy…**: save a [copy without the prompt](Feed#share-a-copy-without-your-prompt) and other hidden data
+- **Share**: a [copy without the prompt](Feed#share-a-copy-without-your-prompt) and other hidden data
 - **Delete**: moves the file to your Recycle Bin (on a network or removable drive, to a Trash folder inside the gallery folder). Changed your mind? Click **Undo**.
 
 > **Tip:** drag a file out of the Gallery onto another app. Drop a ComfyUI picture onto ComfyUI to open the workflow that made it.
@@ -48,9 +52,9 @@ Click a file to see it on the right, with its **Positive** and **Negative** prom
 
 ![Edit in Image, Export and the Edited filter](images/gallery-edit.png)
 
-**Edit in Video** or **Edit in Image** (1) sends the file to that page, so you can add a logo, text, colours and so on. When you save, Kexvyn asks where the edited file should go:
+**Edit** (1) sends the file to that page, so you can add a logo, text, colours and so on. When you save, Kexvyn asks where the edited file should go:
 
-- **In the gallery item**: it's kept with the original, in a versions folder inside the item. You see it under **Versions**, below the buttons. Click a version to use the buttons on it (Open, Export, Edit and so on).
+- **In the gallery item**: it's kept with the original, in a versions folder inside the item. You see it under **Versions**, below the buttons. Click a version to use the buttons on it (View, Export, Edit and so on), and to see its own prompt and settings.
 - **Choose a folder…**: it's saved somewhere else, and the gallery stays as it was.
 
 Tick **Edited** (3) to see only the files that have edited versions.
@@ -93,7 +97,7 @@ Kexvyn reads the names from the ComfyUI settings saved in each file, so files wi
 
 ![Searching the Gallery](images/gallery-search.png)
 
-Click **Search** (or press **Ctrl+F**) and type a word, for example a character or a style from your prompts.
+Click the **search** icon at the top (or press **Ctrl+F**) and type a word, for example a character or a style from your prompts.
 
 - **All files** searches every category and shows only the files that match.
 - **This file** searches the prompt of the selected file.

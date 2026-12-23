@@ -17,13 +17,17 @@ Kexvyn checks for a new version only when you click **Check for updates** in [Se
 
 Links, such as the source code in **About**, open in your own browser.
 
+## Sharing
+
+**E-mail…** and your own websites in the **Share** menu only copy a clean file to the clipboard and open your e-mail program or browser. You decide what you paste and send; Kexvyn uploads nothing.
+
 ## Where your data is kept
 
 - **Settings:** in the file `.kexvyn-qt.json` in your home folder.
 - **Gallery:** in the gallery folders you choose, with a copy of each file and its prompt. Removed items go to your Recycle Bin, or to a Trash folder inside the gallery folder on network and removable drives.
-- **Notes, projects and prompts:** in the folders you choose for them, under **Folders** in [Settings](Settings-and-tips).
+- **Notes, projects, prompts and audio:** in the folders you choose for them, under **Folders** in [Settings](Settings-and-tips).
 - **Finished files:** next to the originals, or in the folder you choose on the Save tab.
 
 ## Your prompts travel with your files
 
-ComfyUI saves your prompt and settings **inside** each picture and clip, and anyone who gets the file can read them, for example with the [Metadata page](Metadata). To share a file without them, use [Share copy…](Feed#share-a-copy-without-your-prompt), or choose **Remove all** on the Metadata tab before you save it. See [Video: Metadata](Video#metadata).
+ComfyUI saves your prompt and settings **inside** each picture and clip, and anyone who gets the file can read them, for example with the [Metadata page](Metadata). To share a file without them, use [Share](Feed#share-a-copy-without-your-prompt), or choose **Remove all** on the Metadata tab before you save it. See [Video: Metadata](Video#metadata).

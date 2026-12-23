@@ -58,6 +58,10 @@ The small copy button above each prompt puts the whole text on the clipboard, re
 
 **Delete** above the cards moves the prompt, with its copies, to the Recycle Bin. **Undo** puts it back, until you close Kexvyn. Your original files are not touched.
 
+## Settings with a prompt
+
+A prompt can keep its **settings** too: model, LoRA, sampler, steps, CFG, seed and so on. Open the **Settings** line under Negative to see them, add your own, remove them or copy them all. **+ Prompt** fills them in from the file, and search finds them.
+
 ## Which prompt does Kexvyn read?
 
 Kexvyn reads what ComfyUI stored in the file. It doesn't guess from the picture. If a workflow has several texts, a node titled **Positive** or **Prompt** goes first. After that, Kexvyn follows the sampler's **positive** and **negative** connections.

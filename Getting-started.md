@@ -21,7 +21,7 @@ Download Kexvyn from the [Releases page](https://github.com/MadJokerAI/Kexvyn/re
 
 ![The window that asks where to keep your files](images/first-start.png)
 
-The first time, Kexvyn asks where to keep your Gallery, notes, projects and prompts:
+The first time, Kexvyn asks where to keep your Gallery, notes, projects, prompts and audio:
 
 - **One folder for everything**: each gets a folder of its own in it.
 - **Choose each folder**: pick a folder for each one.

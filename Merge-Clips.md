@@ -38,6 +38,22 @@ It's part of the [Video page](Video): click **Merge / Edit** above the list. **S
 
 Or **right-click** a clip: **Fade in** and **Fade out** start or end it softly, **Set volume…** sets the whole clip, and **Reset sound** brings back the original. **Undo** takes back a change.
 
+## Your own audio
+
+![Audio on the timeline](images/merge-audio.png)
+
+Music, voices and other sounds go in a row of their own under the clips.
+
+1. Click **+ Audio** (1), or drop an audio file on the row. It's placed where the handle is. You can also use **Use as music** on the [Audio](Audio) page.
+2. Each file is a **block** (2) with its name and shape:
+   - **Drag** it to move it, and drag a side to trim it.
+   - **Split**, **Delete**, **Ctrl+C**, **Ctrl+V** and **Undo** work as for clips.
+   - With **Sound** on, it has a volume line like the clips. **Fade in**, **Fade out** and **Set volume…** are in its right-click menu.
+
+The audio stays at its time in the finished video when you move or trim clips. What goes past the end isn't heard.
+
+**One clip is enough:** you can use the timeline to cut and edit the sound of a single video.
+
 ## Preview with transitions
 
 ![The preview, in the middle of a fade](images/merge-preview.png)
@@ -61,7 +77,7 @@ Right-click a clip for the same: **Copy**, **Paste after** and **Delete**, plus 
 
 ![Open project and Save project](images/merge-project.png)
 
-**Save project…** (2) keeps all your work on the timeline, and **Open project…** (1) brings it back another day. See [Projects](Projects).
+**Save project…** (2) keeps all your work on the timeline, and **Open project…** (1) brings it back another day. Beside the project's name you see **own copies** or **linked files**. See [Projects](Projects).
 
 ## Clips of another size
 
@@ -98,4 +114,4 @@ In the Gallery, a merged video has a **merge mark** in its top right corner and 
 
 ![Where to save the merged video](images/merge-save.png)
 
-The Logo, Text, Audio, Color, Metadata and Quality & Motion tabs work here too, just like with [Single / Batch](Video), and so does adding music or a voice on the Audio tab.
+The Logo, Text, Audio, Color, Metadata and Quality & Motion tabs work here too, just like with [Single / Batch](Video). Your own audio goes on the timeline, as [above](#your-own-audio).

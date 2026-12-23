@@ -13,6 +13,8 @@ The Feed **watches your ComfyUI output folders**. New pictures and clips show up
 
 ## Browse your files
 
+One notch of the mouse wheel moves one row.
+
 ![The Feed's thumbnails and size buttons](images/feed-grid.png)
 
 - The newest files are at the top (1). A small badge in the corner shows if it's a **picture** or a **clip**.
@@ -37,12 +39,16 @@ The **+** buttons turn green for a moment when the file is saved.
 
 ## Share a copy without your prompt
 
-ComfyUI stores your prompt and workflow inside each file, so anyone you send it to can read them. **Share copy…** saves a copy without them, and without other hidden data.
+ComfyUI stores your prompt and workflow inside each file, so anyone you send it to can read them. The **Share** button makes a copy without them, and without other hidden data.
 
-1. Select one or more files and click **Share copy…**.
-2. Choose where to save.
+Select one or more files, click **Share**, and pick:
 
-The picture or clip itself stays exactly the same, and so does your own file. The button is in the viewer (**Share**) and in the Gallery too.
+- **Save a copy…**: save it where you like.
+- **Copy**: put it on the clipboard, to paste with **Ctrl+V** in a chat, an e-mail or a folder.
+- **E-mail…**: copies it and opens a new e-mail to paste it into.
+- **Your websites**: copies it and opens the site in your browser. Add them in [Settings](Settings-and-tips#settings), under **Sharing**. Kexvyn uploads nothing itself.
+
+Tick **Keep the prompt and workflow** when you do want to send them along; it's off each time Kexvyn starts. The picture or clip itself stays exactly the same, and so does your own file. The button is in the viewer and in the Gallery too.
 
 ## Quick-Clip
 
@@ -68,10 +74,12 @@ The viewer isn't a normal picture viewer: it's made for **AI pictures and clips*
 - **Prompt** (3) shows the file's [prompt and settings](#read-the-prompt).
 - **The pencil** (4) opens the tools to [correct a picture](#edit-a-picture).
 - **Quick-Clip** saves a clip with one of your presets.
-- **Share** (5) saves a [copy without your prompt](#share-a-copy-without-your-prompt).
+- **Share** (5) makes a [copy without your prompt](#share-a-copy-without-your-prompt).
 - **?** (6) lists all the keys.
 - **Zoom** with **Ctrl** and the mouse wheel, or **+** and **−**. Drag to move around. Press **1** for the picture's real size, and **0** to fit the window again.
 - **F** or a double-click shows it in full screen. **Esc** leaves full screen, then closes the viewer.
+- **Several viewers** can be open at once: see **When one is already open** in [Settings](Settings-and-tips#settings).
+- **From File Explorer**, open a picture or clip with Kexvyn (**Open with**) and only the viewer shows, with the other files in that folder.
 
 > Would you rather use your own program? In [Settings](Settings-and-tips#settings), under **Viewer**, choose **The Windows program**.
 

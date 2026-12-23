@@ -31,6 +31,8 @@ Your projects are shown as cards (1). Select one to use the buttons (2):
 
 Write notes about the selected project in the box below (3). They're saved as you type.
 
+**Categories** on the left work as on the [Prompts](Prompts) page: make categories and subcategories, and drag a card onto one. The **search** icon at the top looks in names, notes, categories and clip names.
+
 ## When clips were moved
 
 If a project only remembers where its clips are and you have moved them, Kexvyn says which ones it can't find and lets you show where they are now.

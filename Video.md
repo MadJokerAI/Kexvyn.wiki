@@ -82,6 +82,8 @@ A preset keeps the Video page's settings under a name: logo, text, colour, sound
 5. Untick **On** to leave the added audio out of the preview and the saved video for now, without removing it. Tick it again to bring it back.
 6. **Remove** takes the added audio away again.
 
+The added audio here is one file for all the videos. Sounds you keep on the [Audio](Audio) page can be put here with **Use as music**. With Merge / Edit you place your audio [on the timeline](Merge-Clips#your-own-audio) instead.
+
 ## Color
 
 ![The Color tab](images/video-color.png)

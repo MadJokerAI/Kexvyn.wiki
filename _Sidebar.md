@@ -11,9 +11,10 @@
 - [Feed](Feed)
 - [Projects](Projects)
 - [Prompts](Prompts)
+- [Audio](Audio)
 - [Notes & Ideas](Notes-and-Ideas)
 
-**[What's new in 0.8.0](Next-version)**
+**[What's new in 0.9.0](Next-version)**
 
 **[Settings and tips](Settings-and-tips)**
 
