@@ -31,7 +31,7 @@ Your projects are shown as cards (1). Select one to use the buttons (2):
 
 Write notes about the selected project in the box below (3). They're saved as you type.
 
-**Categories** on the left work as on the [Prompts](Prompts) page: make categories and subcategories, and drag a card onto one. The **search** icon at the top looks in names, notes, categories and clip names.
+**Categories** on the left work as on the [Prompts](Prompts) page: make categories and subcategories, and drag a card onto one. The **search** icon at the top (or **Ctrl+F**) looks in names, notes, categories and clip names, in **This project** or in all of them.
 
 ## When clips were moved
 

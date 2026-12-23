@@ -1,6 +1,6 @@
 # Feed
 
-The Feed **watches your ComfyUI output folders**. New pictures and clips show up by themselves as thumbnails, newest first, as soon as ComfyUI makes them. From here you can look at them, read their prompts, and add the good ones to your [Gallery](Gallery).
+The Feed **watches your ComfyUI output folders**. New pictures and clips show up by themselves as thumbnails as soon as ComfyUI makes them. From here you can look at them, read their prompts, and add the good ones to your [Gallery](Gallery).
 
 ## Watch a folder
 
@@ -17,11 +17,24 @@ One notch of the mouse wheel moves one row.
 
 ![The Feed's thumbnails and size buttons](images/feed-grid.png)
 
-- The newest files are at the top (1). A small badge in the corner shows if it's a **picture** or a **clip**.
+- The files (1) show their **resolution**, and clips their length. A small badge in the corner shows if it's a **picture** or a **clip**.
+- **Sort** beside Spacing: **Newest** (every time Kexvyn starts), **Oldest**, **Name A-Z**, **Name Z-A**, **Largest file** or **Smallest file**.
 - A **green tick** next to the name means the file is already in a gallery.
 - Choose the thumbnail size with **Small**, **Medium**, **Large** or **Custom** (2). Custom shows a slider.
 - **Spacing** sets the space between the thumbnails.
 - Untick **Filenames** to hide the names. The pictures then sit closer together; hold the mouse over one to see its name.
+
+## Search
+
+![Searching the Feed](images/feed-search.png)
+
+Click the **search** icon at the top (or press **Ctrl+F**) and type a word from a prompt, a setting or a file name (1). Choose where to look (2):
+
+- **This file** searches the selected file.
+- **All files** shows only the files that match, in the folder you have selected.
+- **All folders** searches every watched folder.
+
+The first search reads your files, so with many of them it takes a while; a turning circle shows that it's still going. To read each file only once, tick **Remember what has been read** in [Settings](Settings-and-tips#general). It's off at first, so nothing is written to disk until you choose it.
 
 ## Look closer and add to the Gallery
 
@@ -76,6 +89,7 @@ The viewer isn't a normal picture viewer: it's made for **AI pictures and clips*
 - **Quick-Clip** saves a clip with one of your presets.
 - **Share** (5) makes a [copy without your prompt](#share-a-copy-without-your-prompt).
 - **?** (6) lists all the keys.
+- The **up arrow** beside it hides the row of buttons. Move the mouse over the viewer and click the **down arrow** to bring it back.
 - **Zoom** with **Ctrl** and the mouse wheel, or **+** and **−**. Drag to move around. Press **1** for the picture's real size, and **0** to fit the window again.
 - **F** or a double-click shows it in full screen. **Esc** leaves full screen, then closes the viewer.
 - **Several viewers** can be open at once: see **When one is already open** in [Settings](Settings-and-tips#settings).

@@ -47,12 +47,12 @@ The small copy button above each prompt puts the whole text on the clipboard, re
 
 ## Categories and subcategories
 
-- **+ Category** makes a new category. Select a category and click **+ Subcategory** to make one inside it.
+- **+ Category** makes a new category. Select a category and click **+ Sub** to make one inside it.
 - **Move a prompt:** pick its category and subcategory in the boxes under its title, or drag its card onto one in the list.
 - Click a category to see all its prompts, also those in its subcategories.
 - **Rename** and **Delete** are for the one you selected. **Deleting a category never deletes your prompts**: they stay, without that category.
 
-**Search prompts** looks in titles, prompts, categories and file names, in every category.
+Click the **search** icon at the top (or press **Ctrl+F**) to search titles, prompts, settings and file names: **This prompt** or all of them, in every category or only the one selected.
 
 ## Delete a prompt
 

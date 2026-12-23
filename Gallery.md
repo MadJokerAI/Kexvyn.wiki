@@ -6,14 +6,15 @@ The Gallery keeps your best pictures and clips in **categories**, together with 
 
 ![Choosing a gallery folder](images/gallery-folders.png)
 
-1. The first time, click **Add** (1), pick **Folder…** and choose or make a folder for your gallery.
-2. You can keep **several gallery folders**, for example one per project or one per style. Switch between them with the **Gallery…** dropdown (2) at the top.
+1. The first time, pick **Add folder…** in the **Gallery…** dropdown (2) at the top, and choose or make a folder for your gallery.
+2. You can keep **several gallery folders**, for example one per project or one per style. Add more and switch between them in the same dropdown.
+3. **Add** (1) then puts files in the gallery you have open.
 
 ## Add a file
 
 ![Adding a clip to the Gallery](images/gallery-add.png)
 
-1. Click **Add** and pick **File…**, or drag a picture or clip onto the Gallery page. You can also add files from the [Metadata page](Metadata) (**Save to gallery**) or the [Feed](Feed).
+1. Click **Add** and pick **File…**, or **Folder…** to copy in all the pictures and clips of a folder (not its subfolders; they go in one category). You can also drag a picture or clip onto the Gallery page. You can also add files from the [Metadata page](Metadata) (**Save to gallery**) or the [Feed](Feed).
 2. Choose a **Category**, or type a new name. A **Subcategory** is optional.
 3. For a clip, Kexvyn shows its **Start**, **Middle** and **End** frames.
 4. Click **Save**.
@@ -26,6 +27,7 @@ The Gallery keeps your best pictures and clips in **categories**, together with 
 - **+ Category** makes a new category, **+ Sub** a subcategory inside the chosen one. **Rename** and **Delete** change the chosen category (2).
 - Tick **Images** and **Videos** to choose what's shown. **Edited** and **Merged** show only files with edited versions, or only merged clips.
 - Pick the thumbnail **Size** (3): **Small**, **Medium**, **Large** or **Custom**, which shows a slider.
+- Each thumbnail shows its **resolution**; change or turn off that text in [Settings](Settings-and-tips#appearance).
 
 ## See a file and its prompt
 
@@ -101,7 +103,7 @@ Click the **search** icon at the top (or press **Ctrl+F**) and type a word, for 
 
 - **All files** searches every category and shows only the files that match.
 - **This file** searches the prompt of the selected file.
-- **All folders** searches every gallery folder on the list, not only the one shown.
+- **All galleries** searches every gallery folder on the list, not only the one shown.
 
 > **Tip:** don't need the ComfyUI settings in the Gallery? Turn them off in [Settings](Settings-and-tips) under **Appearance**.
 

@@ -1,21 +1,21 @@
-## What's new in Kexvyn 0.9.0
+## What's new in Kexvyn 0.10.0
 
-**A new page**
-- ⭐ [Audio](Audio): keep your music and sounds, see their shape, play them, and put them into a video.
-
-**Merge / Edit**
-- ⭐ [Your own audio on the timeline](Merge-Clips#your-own-audio): move, trim, split, copy and fade it.
-- One clip is enough, to edit the sound of a single video.
-
-**Gallery**
-- A title and comments for each item, more clips or pictures added to an item, and files dropped on its details.
-- Small, Medium, Large or Custom thumbnails. The folder list and **Add** are now in the top row.
+**Search**
+- ⭐ [Search the Feed](Feed#search): prompts, settings and file names, in one folder or all of them.
+- The same search row on the Gallery, Feed, Projects and Prompts pages.
 
 **Feed and viewer**
-- ⭐ **Share**: save, copy, e-mail or take a clean copy to your own websites.
-- Several viewers at once, and pictures and clips opened from File Explorer.
+- Sort by date, name or file size.
+- Resolution and length on the thumbnails; colour and size in [Settings](Settings-and-tips#appearance).
+- The viewer's row of buttons can be hidden.
+
+**Gallery**
+- **Add** can copy in a whole folder. New gallery folders are added in the folder dropdown.
+- Resolution on the thumbnails and under Versions.
 
 **Also**
-- Settings with a saved prompt, categories and search for projects, highlighted search, a setting for how long Undo messages stay, and only one Kexvyn at a time.
+- Clip lengths are shown in whole seconds, as File Explorer shows them.
+- Dropdowns without arrows, and **+ Sub** beside **+ Category**.
+- The tabs on the Video page no longer change the height of the file list.
 
 Your Gallery, Notes, Prompts and Projects folders are safe: updates never change or remove them.

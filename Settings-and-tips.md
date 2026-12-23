@@ -13,6 +13,7 @@ Click the **gear** at the top right. The list on the left has six sections.
 - **Go back to the Gallery after editing one of its files**: opens the Gallery with the item selected when it's saved. **Show in Gallery** beside Start does it by hand.
 - **Metadata tab at start**: as you left it, or always **Keep** or **Remove all**.
 - **Updates** (Windows): **Check for updates**, or tick **Check when Kexvyn starts**. When there's a new version, Kexvyn offers to **Download and install** it. On Mac and Linux, download the new file from the [Releases page](https://github.com/MadJokerAI/Kexvyn/releases).
+- **Feed search**: tick **Remember what has been read** to keep what the [Feed's search](Feed#search) has read in a file on your computer, so it isn't read again. Unticking it deletes that file.
 
 ### Appearance
 
@@ -23,6 +24,7 @@ Click the **gear** at the top right. The list on the left has six sections.
 - **Show ComfyUI settings**: untick a page to show only the prompts there.
 - **Badge on merged clips** and **on edited files**: the colours and size of the marks in the Gallery. **Default** brings back the blue.
 - **Frame on thumbnails**: the colour and width of the thin frame around them.
+- **Text on thumbnails**: the resolution (and in the Feed a clip's length) at the bottom of each one. Show or hide it, and choose its colour and size.
 
 ### Viewer
 
