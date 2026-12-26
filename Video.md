@@ -65,6 +65,12 @@ A preset keeps the Video page's settings under a name: logo, text, colour, sound
    - **3D**: the letters stand out with depth, in a darker shade of the text colour. Right puts the depth toward the bottom right, left toward the bottom left
 
    The box follows the shape, and the saved video looks just like the preview.
+6. **Effect** chooses how the text comes in when the video starts. **Length** sets how many seconds it takes:
+   - **Fade in**: the text appears little by little
+   - **Fade in and out**: it also fades away at the end
+   - **Slide in**: it comes in from the nearest edge
+
+   Effects work together with **Movement**. Click **▶** to see one in the preview.
 
 ## Audio
 

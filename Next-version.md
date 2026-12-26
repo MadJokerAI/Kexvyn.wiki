@@ -1,21 +1,22 @@
-## What's new in Kexvyn 0.10.0
+## What's new in Kexvyn 0.11.0
 
-**Search**
-- ⭐ [Search the Feed](Feed#search): prompts, settings and file names, in one folder or all of them.
-- The same search row on the Gallery, Feed, Projects and Prompts pages.
+**ComfyUI** (experimental, off until you turn it on)
+- ⭐ [Generate again](ComfyUI): change a file's prompts or seed and send its workflow back to ComfyUI, from the Feed, the Gallery or the viewer.
+- [Send to ComfyUI](ComfyUI#send-a-saved-prompt) from a saved prompt.
+- See how far each job is, and cancel it, in the [Queue](ComfyUI#follow-and-cancel-jobs) window.
 
-**Feed and viewer**
-- Sort by date, name or file size.
-- Resolution and length on the thumbnails; colour and size in [Settings](Settings-and-tips#appearance).
-- The viewer's row of buttons can be hidden.
+**Prompts**
+- The ComfyUI [workflow](Prompts#the-comfyui-workflow) is kept with a saved prompt.
 
-**Gallery**
-- **Add** can copy in a whole folder. New gallery folders are added in the folder dropdown.
-- Resolution on the thumbnails and under Versions.
+**Text on videos**
+- [Effects](Video#text): Fade in, Fade in and out, and Slide in.
 
-**Also**
-- Clip lengths are shown in whole seconds, as File Explorer shows them.
-- Dropdowns without arrows, and **+ Sub** beside **+ Category**.
-- The tabs on the Video page no longer change the height of the file list.
+**Gallery and Feed**
+- Sort the Gallery, and set the space between its thumbnails.
+- One row above the files on both pages, with a size slider that is always there.
+
+**Viewer**
+- Kexvyn can come in front of open viewers, and each has its own taskbar button.
+- With several open, only the one in front plays sound. Change it in [Settings](Settings-and-tips#viewer).
 
 Your Gallery, Notes, Prompts and Projects folders are safe: updates never change or remove them.

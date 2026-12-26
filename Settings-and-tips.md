@@ -2,7 +2,7 @@
 
 ## Settings
 
-Click the **gear** at the top right. The list on the left has six sections.
+Click the **gear** at the top right. The list on the left has seven sections.
 
 ### General
 
@@ -34,6 +34,7 @@ Click the **gear** at the top right. The list on the left has six sections.
 - **Size of the viewer** and **Place on the screen**: how large it opens, and where.
 - **When one is already open**: use the same window, open another, or ask each time.
 - **Sound** and **Volume at start**: whether clips play with sound, and how loud.
+- **Sound with several open**: **Only the one in front** plays sound, or **All of them**.
 - **At the first and last file**: a short sound when you reach the end of the list.
 
 ### Saving & deleting
@@ -57,6 +58,13 @@ Your own **websites** for the [Share menu](Feed#share-a-copy-without-your-prompt
 - Where your **Gallery**, **Notes & Ideas**, **Projects**, **Prompts** and **Audio** are kept. Changing a folder moves nothing: what you have stays in the old folder, and shows again if you choose it again.
 - **Merged clips go to**: the first clip's folder, a folder you choose, or the Gallery.
 
+### ComfyUI
+
+![The ComfyUI section](images/settings-comfyui.png)
+
+- **Connect to ComfyUI (experimental)**: adds the buttons that send work back to ComfyUI. It's off until you tick it, and while it's off, Kexvyn never contacts ComfyUI. See [ComfyUI](ComfyUI).
+- **Your ComfyUI addresses**: **Add…**, **Change…**, **Remove**, and drag them into order. **Test** asks the selected one whether it's online.
+
 ## About
 
 **About** shows your version, a link to this project, and **Open license files** for FFmpeg, ExifTool and RIFE, which Kexvyn uses.
@@ -79,6 +87,7 @@ Your own **websites** for the [Share menu](Feed#share-a-copy-without-your-prompt
 | macOS says it can't check the app | Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**. |
 | Smooth motion is slow | RIFE runs on your graphics card. Without one, Kexvyn uses FFmpeg, which is slower. Under **Graphics card**, try another card if you have more than one. |
 | Seamless cut doesn't work | It needs RIFE and a graphics card that can run it. |
+| ComfyUI is shown as offline | Check that it's running, and click **Test** in Settings, under ComfyUI. On another computer it must be started with `--listen`, and that computer's firewall must let it through. |
 | No prompt is shown | The file may not come from ComfyUI, or its metadata was removed when it was saved or shared. |
 
 Still stuck? Please tell me in [Issues](https://github.com/MadJokerAI/Kexvyn/issues). Say what you did, what happened, and which version you have (see **About**).

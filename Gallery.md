@@ -26,7 +26,8 @@ The Gallery keeps your best pictures and clips in **categories**, together with 
 - Click a category on the left (1) to see its files.
 - **+ Category** makes a new category, **+ Sub** a subcategory inside the chosen one. **Rename** and **Delete** change the chosen category (2).
 - Tick **Images** and **Videos** to choose what's shown. **Edited** and **Merged** show only files with edited versions, or only merged clips.
-- Pick the thumbnail **Size** (3): **Small**, **Medium**, **Large** or **Custom**, which shows a slider.
+- **Sort** the items (3), above the files: **Newest** (every time Kexvyn starts), **Oldest**, **Name A-Z**, **Name Z-A**, **Largest file** or **Smallest file**. Newest is the last one saved in this gallery. The number of files is shown beside it.
+- Pick the thumbnail size (4): **Small**, **Medium** or **Large**, or any size with the slider. **Spacing** sets the space between them.
 - Each thumbnail shows its **resolution**; change or turn off that text in [Settings](Settings-and-tips#appearance).
 
 ## See a file and its prompt
@@ -45,6 +46,7 @@ To add more clips or pictures to an item, click **+ To item**, or drop files on 
 - **Metadata**: every hidden tag of the file
 - **+ Note**: put a copy of the file in a note on the [Notes & Ideas](Notes-and-Ideas) page, or start a new note with it
 - **+ Prompt**: save its prompt on the [Prompts](Prompts) page, with a copy of the file
+- **Generate again…**: make a new version with ComfyUI. It shows when you have turned on [Connect to ComfyUI](ComfyUI)
 - **Share**: a [copy without the prompt](Feed#share-a-copy-without-your-prompt) and other hidden data
 - **Delete**: moves the file to your Recycle Bin (on a network or removable drive, to a Trash folder inside the gallery folder). Changed your mind? Click **Undo**.
 

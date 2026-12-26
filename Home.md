@@ -20,6 +20,7 @@ It's made for people who create pictures and clips with AI, especially **ComfyUI
 | [Feed](Feed) | Watch your ComfyUI output folders, see new pictures and clips as soon as they're made, read their prompts, touch up pictures, and share copies without the prompt |
 | [Projects](Projects) | Save your work in Merge / Edit, and go on with it later |
 | [Prompts](Prompts) | Save prompts to use again, with pictures made with them |
+| [ComfyUI](ComfyUI) | Send a file's workflow or a saved prompt back to ComfyUI for a new version (experimental) |
 | [Audio](Audio) | Keep your music, voices and sound effects, and put them into your videos |
 | [Notes & Ideas](Notes-and-Ideas) | Write down ideas and prompts, and keep clips and pictures with them |
 
@@ -28,6 +29,6 @@ It's made for people who create pictures and clips with AI, especially **ComfyUI
 1. [Getting started](Getting-started): install Kexvyn and take a quick tour
 2. Pick the page for what you want to do from the table above
 3. [Settings and tips](Settings-and-tips): dark or light mode, updates, and help when something goes wrong
-4. [Privacy](Privacy): everything stays on your computer; the only network use is the update check
+4. [Privacy](Privacy): everything stays on your computer. Kexvyn only checks for updates, and talks to your own ComfyUI if you turn that on
 
 > **Early version:** Kexvyn works, but it's still young and you may run into bugs. If something goes wrong, please tell me in [Issues](https://github.com/MadJokerAI/Kexvyn/issues). It helps a lot.

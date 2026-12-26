@@ -18,9 +18,9 @@ One notch of the mouse wheel moves one row.
 ![The Feed's thumbnails and size buttons](images/feed-grid.png)
 
 - The files (1) show their **resolution**, and clips their length. A small badge in the corner shows if it's a **picture** or a **clip**.
-- **Sort** beside Spacing: **Newest** (every time Kexvyn starts), **Oldest**, **Name A-Z**, **Name Z-A**, **Largest file** or **Smallest file**.
+- **Sort**, above the files: **Newest** (every time Kexvyn starts), **Oldest**, **Name A-Z**, **Name Z-A**, **Largest file** or **Smallest file**.
 - A **green tick** next to the name means the file is already in a gallery.
-- Choose the thumbnail size with **Small**, **Medium**, **Large** or **Custom** (2). Custom shows a slider.
+- Choose the thumbnail size with **Small**, **Medium** or **Large** (2), or any size with the slider.
 - **Spacing** sets the space between the thumbnails.
 - Untick **Filenames** to hide the names. The pictures then sit closer together; hold the mouse over one to see its name.
 
@@ -46,7 +46,8 @@ The first search reads your files, so with many of them it takes a while; a turn
 4. Added one by mistake? **− Gallery** (3) takes it out again. Point at it to see which gallery it's in.
 5. **+ Note** puts a copy of the selected files in a note: a new one, or one you already have. See [Notes & Ideas](Notes-and-Ideas).
 6. **+ Prompt** saves the prompt stored in the file on the [Prompts](Prompts) page, with a copy of the file.
-7. **Delete** moves your own files to the Recycle Bin (Trash on Mac and Linux). **Undo** puts them back. Copies in a gallery or a note are not touched.
+7. **Generate again…** makes a new version with ComfyUI. It shows when you have turned on [Connect to ComfyUI](ComfyUI).
+8. **Delete** moves your own files to the Recycle Bin (Trash on Mac and Linux). **Undo** puts them back. Copies in a gallery or a note are not touched.
 
 The **+** buttons turn green for a moment when the file is saved.
 
@@ -92,7 +93,8 @@ The viewer isn't a normal picture viewer: it's made for **AI pictures and clips*
 - The **up arrow** beside it hides the row of buttons. Move the mouse over the viewer and click the **down arrow** to bring it back.
 - **Zoom** with **Ctrl** and the mouse wheel, or **+** and **−**. Drag to move around. Press **1** for the picture's real size, and **0** to fit the window again.
 - **F** or a double-click shows it in full screen. **Esc** leaves full screen, then closes the viewer.
-- **Several viewers** can be open at once: see **When one is already open** in [Settings](Settings-and-tips#settings).
+- **Several viewers** can be open at once, each with its own button on the taskbar: see **When one is already open** in [Settings](Settings-and-tips#viewer). Only the one in front plays sound, unless you choose **All of them** there. Click Kexvyn to bring it in front of them. Closing Kexvyn closes them too.
+- **Generate…** makes a new version with ComfyUI, when you have turned on [Connect to ComfyUI](ComfyUI).
 - **From File Explorer**, open a picture or clip with Kexvyn (**Open with**) and only the viewer shows, with the other files in that folder.
 
 > Would you rather use your own program? In [Settings](Settings-and-tips#settings), under **Viewer**, choose **The Windows program**.

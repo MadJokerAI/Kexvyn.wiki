@@ -62,6 +62,14 @@ Click the **search** icon at the top (or press **Ctrl+F**) to search titles, pro
 
 A prompt can keep its **settings** too: model, LoRA, sampler, steps, CFG, seed and so on. Open the **Settings** line under Negative to see them, add your own, remove them or copy them all. **+ Prompt** fills them in from the file, and search finds them.
 
+## The ComfyUI workflow
+
+**+ Prompt** also keeps the file's ComfyUI **workflow** with the prompt, so you still have it if the picture or clip is gone. For a prompt you already have, right-click one of its files and pick **Use its prompts**.
+
+The **Workflow** button, on the Settings line, saves it as a **.json** file, shows it in its folder, or removes it. Drag the saved file into ComfyUI to open the workflow. Its texts are those it was made with, not what you changed in Kexvyn later. The button is grey when the prompt has no workflow.
+
+With [Connect to ComfyUI](ComfyUI) turned on, **Send to ComfyUI…** beside the title makes a new picture or clip from your saved prompt.
+
 ## Which prompt does Kexvyn read?
 
 Kexvyn reads what ComfyUI stored in the file. It doesn't guess from the picture. If a workflow has several texts, a node titled **Positive** or **Prompt** goes first. After that, Kexvyn follows the sampler's **positive** and **negative** connections.

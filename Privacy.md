@@ -5,9 +5,9 @@ Kexvyn works on your own computer. Your pictures, clips, prompts and settings st
 ## What stays on your computer
 
 - **Everything you do in Kexvyn.** Adding a logo, merging clips, reading prompts, the Gallery and the Feed all happen on your computer, with FFmpeg, ExifTool and RIFE, which come with Kexvyn.
-- **No account, no tracking, no usage statistics.** Kexvyn never sends your files, prompts or settings anywhere.
+- **No account, no tracking, no usage statistics.** Kexvyn never sends your files, prompts or settings anywhere, unless you turn on [Connect to ComfyUI](#your-own-comfyui).
 
-## The only time Kexvyn goes online: updates
+## The only time Kexvyn goes on the internet by itself: updates
 
 Kexvyn checks for a new version only when you click **Check for updates** in [Settings](Settings-and-tips), or each time it starts if you turn that on there. It's off until you choose it.
 
@@ -16,6 +16,16 @@ Kexvyn checks for a new version only when you click **Check for updates** in [Se
 - **Mac and Linux:** Kexvyn opens the download page in your browser instead.
 
 Links, such as the source code in **About**, open in your own browser.
+
+## Your own ComfyUI
+
+**Connect to ComfyUI** in [Settings](Settings-and-tips#comfyui) is off until you turn it on. While it's off, Kexvyn never contacts ComfyUI. While it's on:
+
+- Kexvyn asks the ComfyUI you chose whether it's online, every 10 seconds, while the Prompts page or a Generate window is shown.
+- When you click **Generate**, it sends the workflow with your prompts and the seed to that address, and follows the job until it's done. Your picture or clip isn't sent.
+- It only goes to the address you chose: this computer, unless you add another one. The connection to another computer isn't encrypted, unless its address starts with `https://`, so use one on your own network.
+
+What ComfyUI does with a workflow is up to ComfyUI and the nodes you have installed there.
 
 ## Sharing
 
